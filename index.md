@@ -14,7 +14,7 @@ dir_attr: ltr
 
     <div class="separator"></div>
 
-    <h1>ALPINSCHULE</h1>
+    <h1>Bergsteigerschule - ALPINSCHULE</h1>
     <p class="subtitle">Alpinismus · Bergsteigen · Natur</p>
 
     <div class="coming-soon">DEMNÄCHST ...</div>
