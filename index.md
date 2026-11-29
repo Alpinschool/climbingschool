@@ -1,6 +1,6 @@
 ---
 layout: landing
-title: Naturfreunde Iran – Alpinschule
+title: Naturfreunde Iran – Bergsteigerschule & Alpinschule Teheran
 description: Naturfreunde Iran – Schule für Alpinismus und Bergsteigen.
 permalink: /
 lang: de
@@ -14,7 +14,7 @@ dir_attr: ltr
 
     <div class="separator"></div>
 
-    <h1>Bergsteigerschule - ALPINSCHULE</h1>
+    <h1>Bergsteigerschule & Alpinschule Teheran</h1>
     <p class="subtitle">Alpinismus · Bergsteigen · Natur</p>
 
     <div class="coming-soon">DEMNÄCHST ...</div>
