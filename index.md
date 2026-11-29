@@ -1,25 +1,94 @@
+
 ---
-layout: about
+layout: landing
+title: Naturfreunde Iran – Alpinschule
+description: Naturfreunde Iran – Schule für Alpinismus und Bergsteigen.
 permalink: /
-title: کاوه‌ رضائی‌شیراز
-description: >-
-  گزارش برنامه‌های صعود با منبع، و ترجمهٔ خبرهایی که در منابع معتبر
-  بین‌المللی می‌خوانم. کاوه‌ رضائی‌شیراز.
-profile:
-  align: right
-  image: /assets/images/logos/1/kavehrs.jpg
-  image_alt: عکس پروفایل کاوه‌ رضائی‌شیراز
-published: true
-dir_attr: rtl
-lang: fa-IR
+lang: de
+dir_attr: ltr
 ---
 
-# درباره من
+<div class="landing">
+  <main class="landing-content">
+    <div class="brand">NATURFREUNDE</div>
+    <div class="country">IRAN</div>
 
-اینجا دفتر گزارش برنامه‌های کوهنوردی شخصی من است: صعودهای اجراشده را به فارسی می‌نویسم تا قبل از برنامه منبع دقیق در دسترس باشد.
+    <div class="separator"></div>
 
-هر گزارش همان اجرا را روایت می‌کند: مسیر و پای‌کار، هوا، تجهیزات، تیم، و جزئیاتی که خودم برای تصمیم‌گیری لازم داشته‌ام. اگر ارتفاع یا مختصات بر اساس داده‌های GPS همراه یا منابع معتبر نداشته باشد، همان را خالی می‌گذارم. چیز غیرمستندی در گزارش برنامه‌های من نخواهید دید.
+    <h1>ALPINSCHULE</h1>
+    <p class="subtitle">Alpinismus · Bergsteigen · Natur</p>
 
-خبرهایی که توی منابع معتبر بین‌المللی می‌بینم و می‌خوانم را ترجمه می‌کنم و در [این بخش]({{ '/news/' | relative_url }}) منتشر می‌کنم.
+    <div class="coming-soon">DEMNÄCHST ...</div>
+  </main>
 
-نویسنده: کاوه‌ رضائی‌شیراز — مهندس نرم‌افزار و کوهنورد. سایت شخصی: [kavehrs.com](https://www.kavehrs.com)
+  <footer class="landing-footer">
+    © 2026 KavehRS.com
+  </footer>
+</div>
+
+<style>
+  body {
+    margin: 0;
+    background: #17231f;
+    color: #f5f3ea;
+    font-family: Arial, sans-serif;
+  }
+
+  .landing {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 30px 20px;
+  }
+
+  .landing-content {
+    margin: auto;
+  }
+
+  .brand {
+    font-size: clamp(30px, 6vw, 58px);
+    font-weight: bold;
+    letter-spacing: 5px;
+  }
+
+  .country {
+    color: #d6b77c;
+    font-size: 22px;
+    letter-spacing: 9px;
+    margin-top: 12px;
+  }
+
+  .separator {
+    width: 100px;
+    height: 1px;
+    background: #738077;
+    margin: 35px auto;
+  }
+
+  .landing h1 {
+    font-size: clamp(27px, 5vw, 42px);
+    letter-spacing: 4px;
+  }
+
+  .subtitle {
+    color: #d5ddd5;
+    letter-spacing: 1px;
+  }
+
+  .coming-soon {
+    margin-top: 75px;
+    color: #d6b77c;
+    font-size: 25px;
+    letter-spacing: 3px;
+  }
+
+  .landing-footer {
+    color: #9eaaa2;
+    font-size: 12px;
+    padding-top: 30px;
+  }
+</style>
