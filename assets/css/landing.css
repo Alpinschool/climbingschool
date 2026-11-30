@@ -6,7 +6,7 @@
   --forest: #0c1612;
   --forest-mid: #15241e;
   --line: rgba(115, 128, 119, 0.55);
-  --fa: "Vazirmatn", "Tahoma", sans-serif;
+  --fa: "Estedad", "Tahoma", sans-serif;
   --de: "Manrope", "Segoe UI", sans-serif;
   --display: "Syne", "Manrope", sans-serif;
 }
@@ -179,8 +179,9 @@ body {
 
 .headline .line[lang="fa"] {
   font-family: var(--fa);
-  font-size: clamp(1.2rem, 3.4vw, 2rem);
-  font-weight: 700;
+  font-size: clamp(1.25rem, 3.6vw, 2.15rem);
+  font-weight: 750;
+  letter-spacing: -0.01em;
 }
 
 .headline .line[lang="de"] {
@@ -207,7 +208,8 @@ body {
 
 .subtitle .line[lang="fa"] {
   font-family: var(--fa);
-  font-size: clamp(0.9rem, 2vw, 1.05rem);
+  font-size: clamp(0.95rem, 2.1vw, 1.1rem);
+  font-weight: 500;
 }
 
 .subtitle .line[lang="de"] {
@@ -239,6 +241,7 @@ body {
 
 .coming-soon [lang="fa"] {
   font-family: var(--fa);
+  font-weight: 700;
 }
 
 .coming-soon [lang="de"] {
