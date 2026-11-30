@@ -1,6 +1,6 @@
 {
-  "name": "گزارش صعود",
-  "short_name": "Logbook",
+  "name": "Naturfreunde Iran",
+  "short_name": "Naturfreunde",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -13,10 +13,10 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#0c1612",
+  "background_color": "#0c1612",
   "display": "standalone",
   "start_url": "/",
-  "lang": "fa-IR",
-  "dir": "rtl"
+  "lang": "de",
+  "dir": "ltr"
 }

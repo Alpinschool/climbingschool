@@ -1,1 +1,8 @@
-climbingschool.ir
+# climbingschool.ir
+
+Single-page site for **Naturfreunde Iran – Bergsteigerschule & Alpinschule Teheran**.
+
+```bash
+bundle install
+bundle exec jekyll serve --host 0.0.0.0 --port 4000
+```
