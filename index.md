@@ -8,18 +8,17 @@ dir_attr: rtl
 ---
 
 <div class="landing">
-  <div class="landing-sky" aria-hidden="true"></div>
+  <img
+    class="landing-photo"
+    src="{{ '/assets/images/hero/tochal-winter.jpg' | relative_url }}"
+    width="1920"
+    height="1280"
+    alt="قله توچال در زمستان، کوه‌های البرز بالای تهران"
+    decoding="async"
+    fetchpriority="high"
+  >
+  <div class="landing-veil" aria-hidden="true"></div>
   <div class="landing-mist" aria-hidden="true"></div>
-
-  <div class="landing-ridges" aria-hidden="true">
-    <svg class="far" viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-      <path fill="#1a2d25" d="M0,224 L120,190 L260,230 L420,150 L580,210 L740,120 L900,200 L1060,140 L1220,210 L1440,160 L1440,320 L0,320 Z"></path>
-    </svg>
-    <svg class="near" viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-      <path fill="#24382f" d="M0,260 L160,210 L320,250 L500,170 L680,240 L860,150 L1040,230 L1220,180 L1440,220 L1440,320 L0,320 Z"></path>
-      <path fill="#182820" d="M0,290 L200,250 L380,280 L560,220 L780,270 L980,210 L1180,265 L1440,240 L1440,320 L0,320 Z"></path>
-    </svg>
-  </div>
 
   <main class="landing-content">
     <img
@@ -57,5 +56,11 @@ dir_attr: rtl
     </p>
   </main>
 
-  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/" dir="ltr">KavehRS.com</a></p>
+  <p class="landing-footer">
+    © {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/" dir="ltr">KavehRS.com</a>
+    <span class="photo-credit" dir="ltr">
+      · Photo: <a href="https://commons.wikimedia.org/wiki/File:981109-Tochal-IMG_0720-2.jpg" rel="noopener noreferrer">Safa Daneshvar</a>
+      (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a>)
+    </span>
+  </p>
 </div>
