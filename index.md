@@ -1,7 +1,7 @@
 ---
 layout: landing
-title: Naturfreunde Iran – مدرسه کوهنوردی و آلپی تهران
-description: Naturfreunde Iran – مدرسه کوهنوردی و آلپی تهران · Bergsteigerschule & Alpinschule Teheran.
+title: Naturfreunde Iran – مدرسه کوهنوردی3 تهران
+description: Naturfreunde Iran – مدرسه کوهنوردی3 تهران · Bergsteigerschule & Alpinschule Teheran.
 permalink: /
 lang: fa
 dir_attr: rtl
@@ -41,7 +41,7 @@ dir_attr: rtl
     <div class="separator" aria-hidden="true"></div>
 
     <h1 class="headline">
-      <span class="line" lang="fa" dir="rtl">مدرسه کوهنوردی و آلپی تهران</span>
+      <span class="line" lang="fa" dir="rtl">مدرسه کوهنوردی3 تهران</span>
       <span class="line" lang="de" dir="ltr">Bergsteigerschule &amp; Alpinschule Teheran</span>
     </h1>
 
