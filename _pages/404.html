@@ -1,10 +1,30 @@
 ---
-layout: default
-title: صفحه پیدا نشد
+layout: landing
+title: Seite nicht gefunden
+description: Die angeforderte Seite existiert nicht.
 permalink: /404.html
+lang: de
+dir_attr: ltr
 noindex: true
 sitemap: false
 ---
 
-<h1>صفحه پیدا نشد</h1>
-<p>صفحه‌ای که دنبالش هستید وجود ندارد. به <a href="{{ '/' | relative_url }}">صفحه اصلی</a> برگردید.</p>
+<div class="landing">
+  <div class="landing-sky" aria-hidden="true"></div>
+  <div class="landing-mist" aria-hidden="true"></div>
+
+  <div class="landing-ridges" aria-hidden="true">
+    <svg class="near" viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
+      <path fill="#24382f" d="M0,260 L160,210 L320,250 L500,170 L680,240 L860,150 L1040,230 L1220,180 L1440,220 L1440,320 L0,320 Z"></path>
+    </svg>
+  </div>
+
+  <main class="landing-content">
+    <p class="brand">404</p>
+    <div class="separator" aria-hidden="true"></div>
+    <h1 class="headline">Seite nicht gefunden</h1>
+    <p class="subtitle">Zurück zur <a href="{{ '/' | relative_url }}" style="color: var(--gold);">Startseite</a></p>
+  </main>
+
+  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/">KavehRS.com</a></p>
+</div>

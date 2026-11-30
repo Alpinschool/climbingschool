@@ -1,93 +1,34 @@
 ---
 layout: landing
 title: Naturfreunde Iran – Bergsteigerschule & Alpinschule Teheran
-description: Naturfreunde Iran – Schule für Alpinismus und Bergsteigen.
+description: Naturfreunde Iran – Schule für Alpinismus und Bergsteigen in Teheran.
 permalink: /
 lang: de
 dir_attr: ltr
 ---
 
 <div class="landing">
+  <div class="landing-sky" aria-hidden="true"></div>
+  <div class="landing-mist" aria-hidden="true"></div>
+
+  <div class="landing-ridges" aria-hidden="true">
+    <svg class="far" viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
+      <path fill="#1a2d25" d="M0,224 L120,190 L260,230 L420,150 L580,210 L740,120 L900,200 L1060,140 L1220,210 L1440,160 L1440,320 L0,320 Z"></path>
+    </svg>
+    <svg class="near" viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
+      <path fill="#24382f" d="M0,260 L160,210 L320,250 L500,170 L680,240 L860,150 L1040,230 L1220,180 L1440,220 L1440,320 L0,320 Z"></path>
+      <path fill="#182820" d="M0,290 L200,250 L380,280 L560,220 L780,270 L980,210 L1180,265 L1440,240 L1440,320 L0,320 Z"></path>
+    </svg>
+  </div>
+
   <main class="landing-content">
-    <div class="brand">NATURFREUNDE</div>
-    <div class="country">IRAN</div>
-
-    <div class="separator"></div>
-
-    <h1>Bergsteigerschule & Alpinschule Teheran</h1>
+    <p class="brand">NATURFREUNDE</p>
+    <p class="country">IRAN</p>
+    <div class="separator" aria-hidden="true"></div>
+    <h1 class="headline">Bergsteigerschule &amp; Alpinschule Teheran</h1>
     <p class="subtitle">Alpinismus · Bergsteigen · Natur</p>
-
-    <div class="coming-soon">DEMNÄCHST ...</div>
+    <p class="coming-soon">DEMNÄCHST …</p>
   </main>
 
-  <footer class="landing-footer">
-    © 2026 KavehRS.com
-  </footer>
+  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/">KavehRS.com</a></p>
 </div>
-
-<style>
-  body {
-    margin: 0;
-    background: #17231f;
-    color: #f5f3ea;
-    font-family: Arial, sans-serif;
-  }
-
-  .landing {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    box-sizing: border-box;
-    padding: 30px 20px;
-  }
-
-  .landing-content {
-    margin: auto;
-  }
-
-  .brand {
-    font-size: clamp(30px, 6vw, 58px);
-    font-weight: bold;
-    letter-spacing: 5px;
-  }
-
-  .country {
-    color: #d6b77c;
-    font-size: 22px;
-    letter-spacing: 9px;
-    margin-top: 12px;
-  }
-
-  .separator {
-    width: 100px;
-    height: 1px;
-    background: #738077;
-    margin: 35px auto;
-  }
-
-  .landing h1 {
-    font-size: clamp(27px, 5vw, 42px);
-    letter-spacing: 4px;
-  }
-
-  .subtitle {
-    color: #d5ddd5;
-    letter-spacing: 1px;
-  }
-
-  .coming-soon {
-    margin-top: 75px;
-    color: #d6b77c;
-    font-size: 25px;
-    letter-spacing: 3px;
-  }
-
-  .landing-footer {
-    color: #9eaaa2;
-    font-size: 12px;
-    padding-top: 30px;
-  }
-</style>

@@ -1,21 +1,25 @@
+---
+layout: compress
+---
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="{{ page.lang | default: site.lang | default: 'de' }}" dir="{{ page.dir_attr | default: 'ltr' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | default: site.title }}</title>
-  <style>
-    body {
-      font-family: Vazirmatn, Tahoma, sans-serif;
-      max-width: 720px;
-      margin: 4rem auto;
-      padding: 0 1rem;
-      line-height: 1.9;
-      color: #222;
-    }
-    h1, h2, h3 { line-height: 1.4; }
-    a { color: #0a66c2; }
-  </style>
+  {% if page.noindex %}
+  <meta name="robots" content="noindex, follow">
+  {% endif %}
+  {% seo %}
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32x32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/favicon-16x16.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+  <link rel="shortcut icon" href="{{ '/favicon.ico' | relative_url }}">
+  <meta name="theme-color" content="#0c1612">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
 </head>
 <body>
   {{ content }}
