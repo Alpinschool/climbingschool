@@ -1,10 +1,10 @@
 ---
 layout: landing
-title: Seite nicht gefunden
-description: Die angeforderte Seite existiert nicht.
+title: صفحه پیدا نشد · Seite nicht gefunden
+description: صفحهٔ درخواستی وجود ندارد · Die angeforderte Seite existiert nicht.
 permalink: /404.html
-lang: de
-dir_attr: ltr
+lang: fa
+dir_attr: rtl
 noindex: true
 sitemap: false
 ---
@@ -20,11 +20,25 @@ sitemap: false
   </div>
 
   <main class="landing-content">
-    <p class="brand">404</p>
+    <img
+      class="brand-logo"
+      src="{{ '/assets/images/brand/naturfreunde.svg' | relative_url }}"
+      width="120"
+      height="126"
+      alt="Naturfreunde"
+      decoding="async"
+    >
+    <p class="brand" lang="de" dir="ltr">404</p>
     <div class="separator" aria-hidden="true"></div>
-    <h1 class="headline">Seite nicht gefunden</h1>
-    <p class="subtitle">Zurück zur <a href="{{ '/' | relative_url }}" style="color: var(--gold);">Startseite</a></p>
+    <h1 class="headline">
+      <span class="line" lang="fa" dir="rtl">صفحه پیدا نشد</span>
+      <span class="line" lang="de" dir="ltr">Seite nicht gefunden</span>
+    </h1>
+    <p class="subtitle">
+      <span class="line" lang="fa" dir="rtl">بازگشت به <a href="{{ '/' | relative_url }}">صفحه اصلی</a></span>
+      <span class="line" lang="de" dir="ltr">Zurück zur <a href="{{ '/' | relative_url }}">Startseite</a></span>
+    </p>
   </main>
 
-  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/">KavehRS.com</a></p>
+  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/" dir="ltr">KavehRS.com</a></p>
 </div>

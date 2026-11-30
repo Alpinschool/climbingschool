@@ -1,10 +1,10 @@
 ---
 layout: landing
-title: Naturfreunde Iran – Bergsteigerschule & Alpinschule Teheran
-description: Naturfreunde Iran – Schule für Alpinismus und Bergsteigen in Teheran.
+title: Naturfreunde Iran – مدرسه کوهنوردی و آلپی تهران
+description: Naturfreunde Iran – مدرسه کوهنوردی و آلپی تهران · Bergsteigerschule & Alpinschule Teheran.
 permalink: /
-lang: de
-dir_attr: ltr
+lang: fa
+dir_attr: rtl
 ---
 
 <div class="landing">
@@ -22,13 +22,40 @@ dir_attr: ltr
   </div>
 
   <main class="landing-content">
-    <p class="brand">NATURFREUNDE</p>
-    <p class="country">IRAN</p>
+    <img
+      class="brand-logo"
+      src="{{ '/assets/images/brand/naturfreunde.svg' | relative_url }}"
+      width="120"
+      height="126"
+      alt="Naturfreunde"
+      decoding="async"
+    >
+
+    <p class="brand" lang="de" dir="ltr">NATURFREUNDE</p>
+    <p class="country">
+      <span lang="fa" dir="rtl">ایران</span>
+      <span class="lang-sep" aria-hidden="true">·</span>
+      <span lang="de" dir="ltr">IRAN</span>
+    </p>
+
     <div class="separator" aria-hidden="true"></div>
-    <h1 class="headline">Bergsteigerschule &amp; Alpinschule Teheran</h1>
-    <p class="subtitle">Alpinismus · Bergsteigen · Natur</p>
-    <p class="coming-soon">DEMNÄCHST …</p>
+
+    <h1 class="headline">
+      <span class="line" lang="fa" dir="rtl">مدرسه کوهنوردی و آلپی تهران</span>
+      <span class="line" lang="de" dir="ltr">Bergsteigerschule &amp; Alpinschule Teheran</span>
+    </h1>
+
+    <p class="subtitle">
+      <span class="line" lang="fa" dir="rtl">آلپی‌نیسم · کوهنوردی · طبیعت</span>
+      <span class="line" lang="de" dir="ltr">Alpinismus · Bergsteigen · Natur</span>
+    </p>
+
+    <p class="coming-soon">
+      <span lang="fa" dir="rtl">به‌زودی …</span>
+      <span class="lang-sep" aria-hidden="true">·</span>
+      <span lang="de" dir="ltr">DEMNÄCHST …</span>
+    </p>
   </main>
 
-  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/">KavehRS.com</a></p>
+  <p class="landing-footer">© {{ 'now' | date: '%Y' }} <a href="https://www.kavehrs.com/" dir="ltr">KavehRS.com</a></p>
 </div>
