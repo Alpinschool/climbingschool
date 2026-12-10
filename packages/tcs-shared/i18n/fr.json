@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "École d’escalade de Téhéran",
+    "siteName": "École de montagne de Téhéran",
     "siteTagline": "Formation, courses et pratique responsable en montagne"
   },
   "nav": {
@@ -13,24 +13,24 @@
     "news": "Actualités",
     "library": "Bibliothèque",
     "contact": "Contact",
-    "units": "Unités spécialisées",
+    "units": "Sections spécialisées",
     "menu": "Menu",
     "skip": "Aller au contenu",
     "language": "Langue"
   },
   "units": {
     "alpine": {
-      "name": "Unité alpine",
+      "name": "Section alpine",
       "blurb": "Alpinisme, glace, dry-tooling et grandes voies",
       "url": "https://logbook.rocks"
     },
     "sport": {
-      "name": "Unité escalade sportive",
-      "blurb": "Rocher, SAE et voies sportives",
+      "name": "Section d’escalade sportive",
+      "blurb": "Escalade sur rocher, escalade en SAE, et escalade sportive",
       "url": "https://sportclimbing.ir"
     },
     "ski": {
-      "name": "Unité ski-alpinisme",
+      "name": "Section ski-alpinisme",
       "blurb": "Alpinisme à skis et ski de montagne",
       "url": "https://skibergsteigen.ir"
     }
@@ -47,15 +47,15 @@
     "noResults": "Aucun résultat pour cette recherche."
   },
   "home": {
-    "title": "École d’escalade de Téhéran",
+    "title": "École de montagne de Téhéran",
     "description": "Formation responsable, programmes de course nationaux et internationaux, et chemin clair vers la montagne.",
-    "heroTitle": "École d’escalade de Téhéran",
+    "heroTitle": "École de montagne de Téhéran",
     "heroLead": "Une école pour former, planifier des courses marquantes et cultiver une pratique responsable.",
     "ctaPrograms": "Programmes de course",
     "ctaLibrary": "Bibliothèque de fascicules",
-    "ctaUnits": "Unités spécialisées",
-    "unitsHeading": "Trois unités spécialisées",
-    "unitsLead": "Chaque unité garde l’identité de son domaine tout en partageant design et UX avec le site mère.",
+    "ctaUnits": "Sections spécialisées",
+    "unitsHeading": "Trois sections spécialisées",
+    "unitsLead": "Chaque section garde l’identité de son domaine tout en partageant design et UX avec le site mère.",
     "programsHeading": "Formation et programmes de course",
     "programsLead": "Au-delà des cours, l’école planifie et mène des courses nationales et internationales.",
     "valuesHeading": "Valeurs que nous pratiquons",
@@ -66,7 +66,7 @@
     "description": "Position de l’école entre formation et conduite de courses.",
     "heading": "À propos de l’école d’escalade de Téhéran",
     "lead": "L’école n’est pas qu’un centre de certificats : elle enseigne, conçoit des courses et favorise l’apprentissage collectif.",
-    "body1": "La structure du site mène clairement aux unités, cours, programmes, comptes rendus et bibliothèque.",
+    "body1": "La structure du site mène clairement aux sections, cours, programmes, comptes rendus et bibliothèque.",
     "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples."
   },
   "courses": {
@@ -160,9 +160,9 @@
     }
   },
   "footer": {
-    "rights": "École d’escalade de Téhéran",
+    "rights": "École de montagne de Téhéran",
     "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Liens des unités"
+    "sampleSites": "Liens des sections"
   },
   "notFound": {
     "title": "Page introuvable",

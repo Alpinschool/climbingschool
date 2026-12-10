@@ -20,17 +20,17 @@
   },
   "units": {
     "alpine": {
-      "name": "Alpin-Bereich",
+      "name": "Alpin-Fachbereich",
       "blurb": "Bergsteigen, Eis, Drytooling und lange Touren",
       "url": "https://logbook.rocks"
     },
     "sport": {
-      "name": "Sportklettern-Bereich",
-      "blurb": "Fels, Hallen und Sportrouten",
+      "name": "Fachbereich Sportklettern",
+      "blurb": "Felsklettern, Hallenklettern und Sportklettern",
       "url": "https://sportclimbing.ir"
     },
     "ski": {
-      "name": "Skibergsteigen-Bereich",
+      "name": "Fachbereich Skibergsteigen",
       "blurb": "Bergsteigen mit Ski und Skitouren",
       "url": "https://skibergsteigen.ir"
     }
@@ -55,7 +55,7 @@
     "ctaLibrary": "Skriptenbibliothek",
     "ctaUnits": "Fachbereiche",
     "unitsHeading": "Drei Fachbereiche",
-    "unitsLead": "Jeder Bereich behält die Identität seines Feldes und teilt Design und UX mit der Mutterseite.",
+    "unitsLead": "Jeder Fachbereich behält die Identität seines Feldes und teilt Design und UX mit der Mutterseite.",
     "programsHeading": "Ausbildung und Tourenprogramme",
     "programsLead": "Neben Kursen plant und führt die Schule markante nationale und internationale Touren durch.",
     "valuesHeading": "Werte, die wir üben",
@@ -162,7 +162,7 @@
   "footer": {
     "rights": "Teheraner Bergsteigerschule",
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Bereichs-Links"
+    "sampleSites": "Fachbereich-Links"
   },
   "notFound": {
     "title": "Seite nicht gefunden",

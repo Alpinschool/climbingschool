@@ -13,24 +13,24 @@
     "news": "News",
     "library": "Library",
     "contact": "Contact",
-    "units": "Specialized units",
+    "units": "Specialized sections",
     "menu": "Menu",
     "skip": "Skip to content",
     "language": "Language"
   },
   "units": {
     "alpine": {
-      "name": "Alpine unit",
+      "name": "Alpine section",
       "blurb": "Mountaineering, ice, dry-tooling, and long climbs",
       "url": "https://logbook.rocks"
     },
     "sport": {
-      "name": "Sport climbing unit",
-      "blurb": "Rock, walls, and sport routes",
+      "name": "Sport climbing section",
+      "blurb": "Natural rock, indoor climbing, and sport climbing",
       "url": "https://sportclimbing.ir"
     },
     "ski": {
-      "name": "Ski mountaineering unit",
+      "name": "Ski mountaineering section",
       "blurb": "Mountaineering on skis and mountain skiing",
       "url": "https://skibergsteigen.ir"
     }
@@ -53,9 +53,9 @@
     "heroLead": "A school for training, planning notable climbs, and practicing responsible mountain culture.",
     "ctaPrograms": "Climb programs",
     "ctaLibrary": "Handout library",
-    "ctaUnits": "Specialized units",
-    "unitsHeading": "Three specialized units",
-    "unitsLead": "Each unit keeps its own field identity while sharing design and UX with the mother site.",
+    "ctaUnits": "Specialized sections",
+    "unitsHeading": "Three specialized sections",
+    "unitsLead": "Each section keeps its own field identity while sharing design and UX with the mother site.",
     "programsHeading": "Training and climb programs",
     "programsLead": "Beyond courses, the school plans and runs notable domestic and international climbs.",
     "valuesHeading": "Values we practice",
@@ -66,7 +66,7 @@
     "description": "How Tehran Climbing School positions training and climb leadership.",
     "heading": "About Tehran Climbing School",
     "lead": "The school is more than certificates: it teaches, designs climbs, and builds shared learning.",
-    "body1": "Site structure gives a clear path to specialized units, courses, climb programs, reports, and the library.",
+    "body1": "Site structure gives a clear path to specialized sections, courses, climb programs, reports, and the library.",
     "body2": "Until real details are confirmed, operational facts stay marked as sample content."
   },
   "courses": {
@@ -162,7 +162,7 @@
   "footer": {
     "rights": "Tehran Climbing School",
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Unit links"
+    "sampleSites": "Section links"
   },
   "notFound": {
     "title": "Page not found",

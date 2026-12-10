@@ -17,6 +17,7 @@ concurrency:
 jobs:
   configure-pages:
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       - name: Set Pages source to GitHub Actions and restore custom domain
         env:
@@ -54,10 +55,8 @@ jobs:
           # Fail the job if we still cannot switch away from legacy without workflow source.
           # 403/401 means the Actions token lacks pages site administration; surface clearly.
           if [ "${code}" != "200" ] && [ "${code}" != "204" ] && [ "${code}" != "201" ]; then
-            echo "::error::Pages API returned HTTP ${code}. Custom domain / build_type may still need a manual Settings → Pages change."
-            # Do not fail deploy entirely if PUT fails — deploy may still refresh github.io.
-            # Apex domain recovery requires this call to succeed.
-            exit 1
+            echo "::warning::Pages API returned HTTP ${code}. Custom domain / build_type still need a manual Settings → Pages change by a repo admin."
+            # Continue: Actions deploy still refreshes github.io; apex needs admin Pages UI.
           fi
 
   build:
