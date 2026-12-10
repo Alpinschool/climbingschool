@@ -1,7 +1,6 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { sampleDestinations, samplePrograms } from "../data/sample";
+import { listingDestinations, listingPrograms } from "../data/listings";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
 import { unitUrl } from "../lib/sites";
 interface Props { locale: Locale }
@@ -13,17 +12,12 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.programs.heading}</h1>
       <p class="tcs-lead">{t.programs.lead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
       <div class="tcs-grid-3">
         {
-          samplePrograms.map((program) => (
+          listingPrograms.map((program) => (
             <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
               <h2>{program.titles[locale]}</h2>
-              <p class="tcs-lead">{program.dates[locale]}</p>
               <p class="related">
-                <span>{t.cross.related}:</span>
-                {" "}
                 <a href={unitUrl(program.unit, locale, "programs")}>
                   {t.units[program.unit].name} — {t.cross.programs}
                 </a>
@@ -35,9 +29,8 @@ const t = getMessages(locale);
       <h2>{t.programs.destinations}</h2>
       <div class="tcs-grid-3">
         {
-          sampleDestinations.map((dest) => (
+          listingDestinations.map((dest) => (
             <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
               <h3>{dest.titles[locale]}</h3>
             </article>
           ))

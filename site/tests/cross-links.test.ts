@@ -12,10 +12,10 @@ import {
 } from "../packages/tcs-shared/sites";
 import { getMessages } from "../packages/tcs-shared/i18n";
 import {
-  sampleCourses,
-  samplePrograms,
-  sampleReports,
-} from "../src/data/sample";
+  listingCourses,
+  listingPrograms,
+  listingReports,
+} from "../src/data/listings";
 
 const units: UnitId[] = ["alpine", "sport", "ski"];
 
@@ -74,14 +74,14 @@ describe("hub cross-site targets", () => {
     expect(unitUrl("ski", "fa", "account")).toBe(`${siteOrigins.ski}/`);
   });
 
-  it("ties sample content to existing unit pages", () => {
-    for (const course of sampleCourses) {
+  it("ties listing content to existing unit pages", () => {
+    for (const course of listingCourses) {
       expect(unitHasRoute(course.unit, "courses")).toBe(true);
     }
-    for (const program of samplePrograms) {
+    for (const program of listingPrograms) {
       expect(unitHasRoute(program.unit, "programs")).toBe(true);
     }
-    for (const report of sampleReports) {
+    for (const report of listingReports) {
       expect(unitHasRoute(report.unit, "reports")).toBe(true);
     }
   });

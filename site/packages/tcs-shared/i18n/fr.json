@@ -21,20 +21,16 @@
   "units": {
     "alpine": {
       "name": "unité alpine",
-      "blurb": "alpinisme, cascade de glace, dry-tooling, grandes voies, escalade mixte"
+      "blurb": "alpinisme, cascade de glace, dry-tooling, grandes voies et escalades mixtes"
     },
     "sport": {
-      "name": "unité d’escalade sportive",
-      "blurb": "escalade, escalade en salle, voies sportives"
+      "name": "unité d’escalade et d’escalade sportive",
+      "blurb": "escalade, escalade de paroi et escalade sportive"
     },
     "ski": {
-      "name": "unité de ski-alpinisme",
-      "blurb": "ski-alpinisme, ski"
+      "name": "unité de ski de montagne",
+      "blurb": "alpinisme à skis et ski"
     }
-  },
-  "sample": {
-    "badge": "Données exemples",
-    "notice": "Cette section utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "states": {
     "loading": "Chargement…",
@@ -45,59 +41,59 @@
   },
   "home": {
     "title": "École de montagne de Téhéran",
-    "description": "Formation, programmes de course nationaux et internationaux, et un chemin clair vers les unités spécialisées et la bibliothèque.",
+    "description": "Formation, programmes de course nationaux et internationaux, et un chemin clair vers les trois unités spécialisées et la bibliothèque.",
     "heroTitle": "École de montagne de Téhéran",
-    "heroLead": "Une école pour former, planifier des courses nationales et internationales marquantes, et pratiquer les valeurs de l’école.",
+    "heroLead": "Outre la formation, l’école planifie et réalise des courses nationales et internationales marquantes pour les alpinistes iraniens et d’autres.",
     "ctaPrograms": "Programmes de course",
     "ctaLibrary": "Bibliothèque de fascicules",
     "ctaUnits": "Unités spécialisées",
     "unitsHeading": "Trois unités spécialisées",
-    "unitsLead": "Chaque unité garde l’identité de son domaine tout en restant cohérente avec le site mère en design et UX.",
-    "programsHeading": "Formation et programmes de course",
-    "programsLead": "Au-delà des cours, l’école planifie et mène des courses nationales et internationales.",
+    "unitsLead": "Chaque unité a une identité et un contenu adaptés à son domaine, tout en restant cohérente avec le site mère en design et UX.",
+    "programsHeading": "Formations et programmes de course",
+    "programsLead": "Outre la formation, l’école planifie et réalise des courses nationales et internationales marquantes.",
     "valuesHeading": "Valeurs que nous pratiquons",
-    "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes."
+    "valuesLead": "Nous montrons les valeurs par des cas concrets dans les programmes—pas seulement par des slogans."
   },
   "about": {
     "title": "À propos de l’école",
-    "description": "Position de l’école entre formation et conduite de courses.",
+    "description": "La place de l’École de montagne de Téhéran dans la formation et les programmes de course.",
     "heading": "À propos de l’école d’escalade de Téhéran",
-    "lead": "L’école n’est pas qu’un centre de certificats : elle enseigne, conçoit des courses et favorise l’apprentissage collectif.",
-    "body1": "La structure du site mène clairement aux unités spécialisées, cours, programmes, comptes rendus et bibliothèque.",
-    "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples."
+    "lead": "L’école n’est pas seulement un centre de formation ou de certification ; elle forme, planifie et réalise des courses marquantes.",
+    "body1": "La structure du site mène clairement aux trois unités spécialisées, cours, programmes, comptes rendus et bibliothèque.",
+    "body2": "Cette place est claire dans la structure du site, la page d’accueil et les trois unités spécialisées."
   },
   "courses": {
     "title": "Cours et programmes éducatifs",
-    "description": "Cours exemples remplaçables.",
+    "description": "Cours et programmes éducatifs de l’École de montagne de Téhéran.",
     "heading": "Cours et programmes éducatifs",
-    "lead": "La liste ci-dessous est un exemple ; niveau, dates et places ne sont pas définitifs."
+    "lead": "Liste des cours avec liens vers l’unité spécialisée associée."
   },
   "programs": {
     "title": "Programmes de course nationaux et internationaux",
-    "description": "Programmes et destinations exemples.",
+    "description": "Programmes de course nationaux et internationaux de l’École de montagne de Téhéran.",
     "heading": "Programmes de course",
-    "lead": "Courses marquantes ; les détails opérationnels restent des exemples jusqu’à confirmation.",
+    "lead": "Courses nationales et internationales marquantes et destinations associées.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "Lorsqu’un appel réel sera publié, exigences, niveau et places apparaîtront ici. Pour l’instant seul un contact exemple est montré.",
-    "destinations": "Destinations exemples"
+    "howToJoinBody": "Exigences, niveau et places sont publiés avec chaque appel. Utilisez le contact pour le suivi.",
+    "destinations": "Destinations"
   },
   "reports": {
     "title": "Comptes rendus de courses réalisées",
-    "description": "Structure exemple pour les comptes rendus.",
+    "description": "Comptes rendus de courses réalisées.",
     "heading": "Comptes rendus",
-    "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
+    "lead": "Les comptes rendus sont publiés après les programmes."
   },
   "instructors": {
     "title": "Encadrants et équipe",
-    "description": "Profils exemples jusqu’aux informations réelles.",
+    "description": "Encadrants et équipe de l’École de montagne de Téhéran.",
     "heading": "Encadrants et équipe",
-    "lead": "Profils exemples et remplaçables ; aucun CV inventé."
+    "lead": "Les profils d’encadrants apparaîtront ici lorsque des informations réelles seront disponibles."
   },
   "news": {
     "title": "Actualités et événements",
-    "description": "Actualités exemples.",
+    "description": "Actualités et événements de l’École de montagne de Téhéran.",
     "heading": "Actualités et événements",
-    "lead": "Jusqu’à de vraies publications, seuls la mise en page et des exemples apparaissent."
+    "lead": "Les actualités apparaissent ici lorsqu’elles sont publiées."
   },
   "library": {
     "title": "Bibliothèque de fascicules",
@@ -121,46 +117,45 @@
   },
   "contact": {
     "title": "Contact",
-    "description": "Contact exemple jusqu’à confirmation.",
-    "heading": "Contacter l’école",
-    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "description": "Contacter l’École de montagne de Téhéran.",
+    "heading": "Nous contacter",
+    "lead": "Le formulaire valide côté navigateur et n’est pas encore relié à un envoi réel.",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
-    "submit": "Envoyer (exemple)",
-    "success": "Accepté localement (envoi réel non activé).",
+    "submit": "Envoyer",
+    "success": "Accepté localement.",
     "emailError": "Saisissez un e-mail valide.",
     "required": "Ce champ est obligatoire.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation."
+    "emailExample": "name@example.com"
   },
   "values": {
     "nature": {
       "title": "Protéger la nature",
-      "example": "Chaque appel programme exemple inclut un guide de conduite en montagne et un plan déchets."
+      "example": "Guide de conduite en nature et attention à l’impact environnemental des programmes."
     },
     "travel": {
-      "title": "Voyage à faible impact",
-      "example": "Les programmes examinent l’impact des déplacements, du camp et du matériel."
+      "title": "Voyage et course à faible impact",
+      "example": "Promouvoir un voyage et une course responsables à faible impact."
     },
     "access": {
-      "title": "Accessibilité et inclusion",
-      "example": "Prérequis, niveau et listes de matériel sont rédigés clairement."
+      "title": "Accessibilité",
+      "example": "Informations claires pour les participants afin de rendre nature et montagne plus accessibles à des publics divers."
     },
     "solidarity": {
-      "title": "Solidarité et respect",
-      "example": "La coopération avec les communautés locales de voie figure dans la checklist."
+      "title": "Coopération et solidarité",
+      "example": "Coopération, solidarité et respect entre alpinistes, cultures et communautés locales."
     },
     "fairness": {
       "title": "Équité et responsabilité collective",
-      "example": "Places, coûts exemples et rôles sont indiqués ouvertement."
+      "example": "Équité, participation, apprentissage et responsabilité collective."
     }
   },
   "footer": {
     "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Liens des unités",
     "and": "et",
-    "partner": "Kavehrs.com"
+    "partner": "Kavehrs.com",
+    "unitLinks": "Liens des unités"
   },
   "notFound": {
     "title": "Page introuvable",

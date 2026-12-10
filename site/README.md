@@ -27,4 +27,4 @@ Build-time sync from the public [`Alpinschool/msfi-library`](https://github.com/
 
 ## Content note
 
-Programs, courses, instructors, dates, prices, and contacts are **sample / replaceable** until the owner supplies confirmed data. No outside organizational affiliations are claimed in site copy.
+Do not invent dates, prices, capacity, levels, named instructors, or contact details. No outside organizational affiliations are claimed in site copy.

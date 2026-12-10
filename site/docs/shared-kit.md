@@ -44,7 +44,7 @@ Keep CSS custom property prefix `--tcs-` stable so unit themes can override acce
 | --- | --- | --- |
 | `--tcs-fir` | lichen green | keep or shift hue per unit |
 | `--tcs-ice` | glacier blue | cooler for alpine, warmer for sport |
-| `--tcs-rope` | tan accent | sparingly for sample badges |
+| `--tcs-rope` | tan accent | sparingly for accents |
 
 Fonts: Estedad (FA/AR) ships under `public/fonts/estedad/`. Latin pair: Syne (display) + Figtree (UI).
 

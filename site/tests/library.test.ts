@@ -23,7 +23,7 @@ const files: LibraryFile[] = [
     ext: "pdf",
   },
   {
-    title: "Sample unavailable",
+    title: "Unavailable handout",
     category: "بدون دسته",
     category_slug: "bedoon-daste",
     date: "",

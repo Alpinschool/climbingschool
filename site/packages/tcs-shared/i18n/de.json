@@ -21,20 +21,16 @@
   "units": {
     "alpine": {
       "name": "Alpin-Einheit",
-      "blurb": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren, Mixedklettern"
+      "blurb": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren und Mixedklettern"
     },
     "sport": {
-      "name": "Sportkletter-Einheit",
-      "blurb": "Felsklettern, Hallenklettern, Sportrouten"
+      "name": "Einheit für Felsklettern und Sportklettern",
+      "blurb": "Felsklettern, Wandklettern und Sportklettern"
     },
     "ski": {
-      "name": "Skibergsteigen-Einheit",
-      "blurb": "Bergsteigen mit Ski, Skifahren"
+      "name": "Bergski-Einheit",
+      "blurb": "Bergsteigen mit Ski und Skifahren"
     }
-  },
-  "sample": {
-    "badge": "Beispieldaten",
-    "notice": "Dieser Abschnitt enthält klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "states": {
     "loading": "Wird geladen…",
@@ -45,59 +41,59 @@
   },
   "home": {
     "title": "Teheraner Bergsteigerschule",
-    "description": "Ausbildung, nationale und internationale Tourenprogramme sowie ein klarer Weg zu spezialisierten Einheiten und zur Bibliothek.",
+    "description": "Ausbildung, nationale und internationale Tourenprogramme sowie ein klarer Weg zu den drei spezialisierten Einheiten und zur Bibliothek.",
     "heroTitle": "Teheraner Bergsteigerschule",
-    "heroLead": "Eine Schule für Ausbildung, Planung bedeutender nationaler und internationaler Touren und gelebte Schulwerte.",
+    "heroLead": "Neben der Ausbildung plant und führt die Schule bedeutende nationale und internationale Touren für iranische und andere Bergsteiger durch.",
     "ctaPrograms": "Tourenprogramme",
     "ctaLibrary": "Skriptenbibliothek",
     "ctaUnits": "Spezialisierte Einheiten",
     "unitsHeading": "Drei spezialisierte Einheiten",
-    "unitsLead": "Jede Einheit behält die Identität ihres Feldes und bleibt in Design und UX mit der Mutterseite konsistent.",
+    "unitsLead": "Jede Einheit hat Identität und Inhalt passend zu ihrem Feld und bleibt in Design und UX mit der Mutterseite konsistent.",
     "programsHeading": "Ausbildung und Tourenprogramme",
-    "programsLead": "Neben Kursen plant und führt die Schule markante nationale und internationale Touren durch.",
+    "programsLead": "Neben der Ausbildung plant und führt die Schule bedeutende nationale und internationale Touren durch.",
     "valuesHeading": "Werte, die wir üben",
-    "valuesLead": "Werte zeigen wir mit praktischen Beispielen in Programmen—nicht nur mit Slogans."
+    "valuesLead": "Werte zeigen wir mit konkreten Fällen in Programmen—nicht nur mit Slogans."
   },
   "about": {
     "title": "Über die Schule",
-    "description": "Position der Schule zwischen Ausbildung und Tourenleitung.",
+    "description": "Wie die Teheraner Bergsteigerschule Ausbildung und bedeutende Tourenprogramme einordnet.",
     "heading": "Über die Teheraner Bergsteigerschule",
-    "lead": "Die Schule ist mehr als Zertifikate: Sie bildet aus, entwirft Touren und fördert gemeinsames Lernen.",
-    "body1": "Die Struktur führt klar zu spezialisierten Einheiten, Kursen, Touren, Berichten und Bibliothek.",
-    "body2": "Solange echte Details fehlen, bleiben Betriebsangaben als Beispiele markiert."
+    "lead": "Die Schule ist nicht nur Ausbildungs- oder Zertifizierungsstelle; sie bildet aus und plant und führt bedeutende Touren durch.",
+    "body1": "Die Struktur führt klar zu den drei spezialisierten Einheiten, Kursen, Touren, Berichten und zur Bibliothek.",
+    "body2": "Diese Stellung ist in der Site-Struktur, der Startseite und den drei spezialisierten Einheiten klar."
   },
   "courses": {
     "title": "Kurse und Bildungsprogramme",
-    "description": "Beispielkurse (ersetzbar).",
+    "description": "Kurse und Ausbildungsprogramme der Teheraner Bergsteigerschule.",
     "heading": "Kurse und Bildungsprogramme",
-    "lead": "Die Liste ist beispielhaft; Niveau, Daten und Plätze sind nicht endgültig."
+    "lead": "Kursliste mit Links zur zugehörigen spezialisierten Einheit."
   },
   "programs": {
     "title": "Nationale und internationale Tourenprogramme",
-    "description": "Beispielprogramme und Ziele (ersetzbar).",
+    "description": "Nationale und internationale Tourenprogramme der Teheraner Bergsteigerschule.",
     "heading": "Tourenprogramme",
-    "lead": "Markante Touren; Betriebsdetails bleiben bis zur Bestätigung Beispiele.",
+    "lead": "Bedeutende nationale und internationale Touren und zugehörige Ziele.",
     "howToJoin": "So nehmen Sie teil",
-    "howToJoinBody": "Bei einem echten Aufruf erscheinen Anforderungen, Niveau und Plätze hier. Derzeit nur ein Beispielkontakt.",
-    "destinations": "Beispielziele"
+    "howToJoinBody": "Anforderungen, Niveau und Plätze werden mit jedem Aufruf veröffentlicht. Nutzen Sie den Kontakt für Rückfragen.",
+    "destinations": "Ziele"
   },
   "reports": {
     "title": "Berichte abgeschlossener Touren",
-    "description": "Beispielstruktur für Tourberichte.",
+    "description": "Berichte abgeschlossener Touren.",
     "heading": "Tourberichte",
-    "lead": "Berichte erscheinen nach Abschluss. Die Einträge unten zeigen nur die Struktur."
+    "lead": "Berichte erscheinen nach Abschluss der Programme."
   },
   "instructors": {
     "title": "Ausbilder und Team",
-    "description": "Beispielprofile bis zu echten Angaben.",
+    "description": "Ausbilder und Team der Teheraner Bergsteigerschule.",
     "heading": "Ausbilder und Team",
-    "lead": "Profile sind Beispiele und ersetzbar; keine erfundenen Lebensläufe."
+    "lead": "Ausbilderprofile erscheinen hier, sobald echte Informationen vorliegen."
   },
   "news": {
     "title": "News und Veranstaltungen",
-    "description": "Beispiel-News der Schule.",
+    "description": "News und Veranstaltungen der Teheraner Bergsteigerschule.",
     "heading": "News und Veranstaltungen",
-    "lead": "Bis zu echten Meldungen erscheinen nur Layout und Beispiele."
+    "lead": "News erscheinen hier nach Veröffentlichung."
   },
   "library": {
     "title": "Skriptenbibliothek",
@@ -121,46 +117,45 @@
   },
   "contact": {
     "title": "Kontakt",
-    "description": "Beispielkontakt bis zur Bestätigung.",
-    "heading": "Kontakt zur Schule",
-    "lead": "Das Formular prüft nur im Browser und ist an keinen Live-Dienst angebunden.",
+    "description": "Kontakt zur Teheraner Bergsteigerschule.",
+    "heading": "Kontakt",
+    "lead": "Das Formular prüft im Browser und ist noch nicht an einen echten Versanddienst angebunden.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
-    "submit": "Beispiel senden",
-    "success": "Lokal akzeptiert (echter Versand noch nicht aktiv).",
+    "submit": "Senden",
+    "success": "Lokal angenommen.",
     "emailError": "Bitte gültige E-Mail eingeben.",
     "required": "Pflichtfeld.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Echte Adresse und Telefon erscheinen nach Bestätigung."
+    "emailExample": "name@example.com"
   },
   "values": {
     "nature": {
       "title": "Natur schützen",
-      "example": "Jeder Beispiel-Aufruf enthält einen Bergverhaltensleitfaden und einen Abfallplan."
+      "example": "Leitfaden zum Verhalten in der Natur und Beachtung der Umweltwirkung von Programmen."
     },
     "travel": {
-      "title": "Reise mit geringem Einfluss",
-      "example": "Programme prüfen Anreise, Lager und Material und bevorzugen schonendere Optionen."
+      "title": "Reise und Tour mit geringer Wirkung",
+      "example": "Verantwortungsvolle Reise und Touren mit geringer Umweltwirkung fördern."
     },
     "access": {
-      "title": "Zugänglichkeit und Teilhabe",
-      "example": "Voraussetzungen, Niveau und Packlisten sind klar formuliert."
+      "title": "Zugänglichkeit",
+      "example": "Klare Informationen für Teilnehmende, damit Natur- und Bergerlebnisse für vielfältige Menschen zugänglicher werden."
     },
     "solidarity": {
-      "title": "Solidarität und Respekt",
-      "example": "Zusammenarbeit mit lokalen Routengemeinschaften steht auf der Checkliste."
+      "title": "Zusammenarbeit und Solidarität",
+      "example": "Zusammenarbeit, Solidarität und Respekt unter Bergsteigern, Kulturen und lokalen Gemeinschaften."
     },
     "fairness": {
-      "title": "Fairness und gemeinsame Verantwortung",
-      "example": "Beispielplätze, Kosten und Rollen werden offen genannt."
+      "title": "Gerechtigkeit und gemeinsame Verantwortung",
+      "example": "Gerechtigkeit, Teilhabe, Lernen und gemeinsame Verantwortung."
     }
   },
   "footer": {
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Einheiten-Links",
     "and": "und",
-    "partner": "Kavehrs.com"
+    "partner": "Kavehrs.com",
+    "unitLinks": "Einheiten-Links"
   },
   "notFound": {
     "title": "Seite nicht gefunden",
