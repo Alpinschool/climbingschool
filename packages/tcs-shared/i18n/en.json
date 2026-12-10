@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "siteName": "Tehran Climbing School",
+    "siteTagline": "Training, climbs, and responsible mountain craft"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "courses": "Courses",
+    "programs": "Climb programs",
+    "reports": "Climb reports",
+    "instructors": "Instructors",
+    "news": "News",
+    "library": "Library",
+    "contact": "Contact",
+    "units": "Specialized units",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "units": {
+    "alpine": {
+      "name": "Alpine unit",
+      "blurb": "Mountaineering, ice, dry-tooling, and long climbs",
+      "url": "https://logbook.rocks"
+    },
+    "sport": {
+      "name": "Sport climbing unit",
+      "blurb": "Rock, walls, and sport routes",
+      "url": "https://sportclimbing.ir"
+    },
+    "ski": {
+      "name": "Ski mountaineering unit",
+      "blurb": "Mountaineering on skis and mountain skiing",
+      "url": "https://skibergsteigen.ir"
+    }
+  },
+  "sample": {
+    "badge": "Sample data",
+    "notice": "This section uses clearly marked, replaceable sample content and is not final until confirmed."
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing to show yet.",
+    "error": "Something went wrong while loading.",
+    "retry": "Try again",
+    "noResults": "No results match this search."
+  },
+  "home": {
+    "title": "Tehran Climbing School",
+    "description": "Responsible training, domestic and international climb programs, and a clear path into mountain craft.",
+    "heroTitle": "Tehran Climbing School",
+    "heroLead": "A school for training, planning notable climbs, and practicing responsible mountain culture.",
+    "ctaPrograms": "Climb programs",
+    "ctaLibrary": "Handout library",
+    "ctaUnits": "Specialized units",
+    "unitsHeading": "Three specialized units",
+    "unitsLead": "Each unit keeps its own field identity while sharing design and UX with the mother site.",
+    "programsHeading": "Training and climb programs",
+    "programsLead": "Beyond courses, the school plans and runs notable domestic and international climbs.",
+    "valuesHeading": "Values we practice",
+    "valuesLead": "We show values through practical examples in programs—not slogans alone."
+  },
+  "about": {
+    "title": "About the school",
+    "description": "How Tehran Climbing School positions training and climb leadership.",
+    "heading": "About Tehran Climbing School",
+    "lead": "The school is more than certificates: it teaches, designs climbs, and builds shared learning.",
+    "body1": "Site structure gives a clear path to specialized units, courses, climb programs, reports, and the library.",
+    "body2": "Until real details are confirmed, operational facts stay marked as sample content."
+  },
+  "courses": {
+    "title": "Courses and educational programs",
+    "description": "Sample courses for Tehran Climbing School (replaceable).",
+    "heading": "Courses and educational programs",
+    "lead": "The list below is sample content; level, dates, and capacity are not final."
+  },
+  "programs": {
+    "title": "Domestic and international climb programs",
+    "description": "Sample climb programs and destinations (replaceable).",
+    "heading": "Climb programs",
+    "lead": "Notable domestic and international climbs; operational details remain sample until confirmed.",
+    "howToJoin": "How to join a program",
+    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
+    "destinations": "Sample destinations"
+  },
+  "reports": {
+    "title": "Reports of completed climbs",
+    "description": "Sample structure for completed climb reports.",
+    "heading": "Climb reports",
+    "lead": "Reports publish after programs finish. Items below illustrate structure only."
+  },
+  "instructors": {
+    "title": "Instructors and staff",
+    "description": "Sample instructor profiles until real information is provided.",
+    "heading": "Instructors and staff",
+    "lead": "Profiles are sample and replaceable; no fabricated résumés."
+  },
+  "news": {
+    "title": "News and events",
+    "description": "Sample news and events for the school.",
+    "heading": "News and events",
+    "lead": "Until real news is published, only layout and sample items appear."
+  },
+  "library": {
+    "title": "Handout library",
+    "description": "Search and browse handouts mirrored from the public library repository.",
+    "heading": "Handout library",
+    "lead": "The catalog is built only from real public-repository metadata—no invented authors or blurbs.",
+    "search": "Search title or category",
+    "category": "Category",
+    "allCategories": "All categories",
+    "availability": "Availability",
+    "hosted": "Hosted",
+    "unavailable": "Unavailable at origin",
+    "download": "Download",
+    "openSource": "Catalog source",
+    "size": "Size",
+    "date": "Date",
+    "type": "Type",
+    "sourceNote": "Files load from the public handout mirror. The school does not claim ownership or representation of the original publisher; it only helps stable access to a public catalog.",
+    "syncError": "Library catalog sync failed. Retry or visit again later.",
+    "count": "{n} items"
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Sample contact path until confirmed details are provided.",
+    "heading": "Contact the school",
+    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit sample",
+    "success": "Accepted locally (real delivery is not enabled yet).",
+    "emailError": "Enter a valid email.",
+    "required": "This field is required.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Real address and phone will appear here after confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protecting nature",
+      "example": "Each sample program call includes a mountain conduct guide and waste plan."
+    },
+    "travel": {
+      "title": "Low-impact travel",
+      "example": "Programs review travel, camp, and gear impact and favor lower-impact options."
+    },
+    "access": {
+      "title": "Accessibility and inclusion",
+      "example": "Prerequisites, level, and gear lists are written clearly so diverse participants can decide."
+    },
+    "solidarity": {
+      "title": "Solidarity and respect",
+      "example": "Working with local route communities and respecting host culture is part of the run checklist."
+    },
+    "fairness": {
+      "title": "Fairness and shared responsibility",
+      "example": "Sample capacity, costs, and roles are stated openly; shared learning is part of review."
+    }
+  },
+  "footer": {
+    "rights": "Tehran Climbing School",
+    "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
+    "sampleSites": "Unit links"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "404",
+    "lead": "This path does not exist or has moved.",
+    "home": "Back home"
+  }
+}

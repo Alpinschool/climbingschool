@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getMessages, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="about" title={t.about.title} description={t.about.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.about.heading}</h1>
+      <p class="tcs-lead">{t.about.lead}</p>
+      <p>{t.about.body1}</p>
+      <p>{t.about.body2}</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "siteName": "École d’escalade de Téhéran",
+    "siteTagline": "Formation, courses et pratique responsable en montagne"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "courses": "Cours",
+    "programs": "Programmes de course",
+    "reports": "Comptes rendus",
+    "instructors": "Encadrants",
+    "news": "Actualités",
+    "library": "Bibliothèque",
+    "contact": "Contact",
+    "units": "Unités spécialisées",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "language": "Langue"
+  },
+  "units": {
+    "alpine": {
+      "name": "Unité alpine",
+      "blurb": "Alpinisme, glace, dry-tooling et grandes voies",
+      "url": "https://logbook.rocks"
+    },
+    "sport": {
+      "name": "Unité escalade sportive",
+      "blurb": "Rocher, SAE et voies sportives",
+      "url": "https://sportclimbing.ir"
+    },
+    "ski": {
+      "name": "Unité ski-alpinisme",
+      "blurb": "Alpinisme à skis et ski de montagne",
+      "url": "https://skibergsteigen.ir"
+    }
+  },
+  "sample": {
+    "badge": "Données exemples",
+    "notice": "Cette section utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
+  },
+  "states": {
+    "loading": "Chargement…",
+    "empty": "Rien à afficher pour le moment.",
+    "error": "Échec du chargement.",
+    "retry": "Réessayer",
+    "noResults": "Aucun résultat pour cette recherche."
+  },
+  "home": {
+    "title": "École d’escalade de Téhéran",
+    "description": "Formation responsable, programmes de course nationaux et internationaux, et chemin clair vers la montagne.",
+    "heroTitle": "École d’escalade de Téhéran",
+    "heroLead": "Une école pour former, planifier des courses marquantes et cultiver une pratique responsable.",
+    "ctaPrograms": "Programmes de course",
+    "ctaLibrary": "Bibliothèque de fascicules",
+    "ctaUnits": "Unités spécialisées",
+    "unitsHeading": "Trois unités spécialisées",
+    "unitsLead": "Chaque unité garde l’identité de son domaine tout en partageant design et UX avec le site mère.",
+    "programsHeading": "Formation et programmes de course",
+    "programsLead": "Au-delà des cours, l’école planifie et mène des courses nationales et internationales.",
+    "valuesHeading": "Valeurs que nous pratiquons",
+    "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes."
+  },
+  "about": {
+    "title": "À propos de l’école",
+    "description": "Position de l’école entre formation et conduite de courses.",
+    "heading": "À propos de l’école d’escalade de Téhéran",
+    "lead": "L’école n’est pas qu’un centre de certificats : elle enseigne, conçoit des courses et favorise l’apprentissage collectif.",
+    "body1": "La structure du site mène clairement aux unités, cours, programmes, comptes rendus et bibliothèque.",
+    "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples."
+  },
+  "courses": {
+    "title": "Cours et programmes éducatifs",
+    "description": "Cours exemples remplaçables.",
+    "heading": "Cours et programmes éducatifs",
+    "lead": "La liste ci-dessous est un exemple ; niveau, dates et places ne sont pas définitifs."
+  },
+  "programs": {
+    "title": "Programmes de course nationaux et internationaux",
+    "description": "Programmes et destinations exemples.",
+    "heading": "Programmes de course",
+    "lead": "Courses marquantes ; les détails opérationnels restent des exemples jusqu’à confirmation.",
+    "howToJoin": "Comment rejoindre un programme",
+    "howToJoinBody": "Lorsqu’un appel réel sera publié, exigences, niveau et places apparaîtront ici. Pour l’instant seul un contact exemple est montré.",
+    "destinations": "Destinations exemples"
+  },
+  "reports": {
+    "title": "Comptes rendus de courses réalisées",
+    "description": "Structure exemple pour les comptes rendus.",
+    "heading": "Comptes rendus",
+    "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
+  },
+  "instructors": {
+    "title": "Encadrants et équipe",
+    "description": "Profils exemples jusqu’aux informations réelles.",
+    "heading": "Encadrants et équipe",
+    "lead": "Profils exemples et remplaçables ; aucun CV inventé."
+  },
+  "news": {
+    "title": "Actualités et événements",
+    "description": "Actualités exemples.",
+    "heading": "Actualités et événements",
+    "lead": "Jusqu’à de vraies publications, seuls la mise en page et des exemples apparaissent."
+  },
+  "library": {
+    "title": "Bibliothèque de fascicules",
+    "description": "Recherche et parcours des fascicules du dépôt public.",
+    "heading": "Bibliothèque de fascicules",
+    "lead": "Le catalogue n’utilise que des métadonnées réelles du dépôt public—sans auteurs ni textes inventés.",
+    "search": "Rechercher titre ou catégorie",
+    "category": "Catégorie",
+    "allCategories": "Toutes les catégories",
+    "availability": "Disponibilité",
+    "hosted": "Hébergé",
+    "unavailable": "Indisponible à la source",
+    "download": "Télécharger",
+    "openSource": "Source du catalogue",
+    "size": "Taille",
+    "date": "Date",
+    "type": "Type",
+    "sourceNote": "Les fichiers proviennent du miroir public. L’école ne revendique ni propriété ni représentation de l’éditeur d’origine ; elle facilite un accès stable à un catalogue public.",
+    "syncError": "Échec de synchronisation du catalogue. Réessayez plus tard.",
+    "count": "{n} éléments"
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Contact exemple jusqu’à confirmation.",
+    "heading": "Contacter l’école",
+    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "name": "Nom",
+    "email": "E-mail",
+    "message": "Message",
+    "submit": "Envoyer (exemple)",
+    "success": "Accepté localement (envoi réel non activé).",
+    "emailError": "Saisissez un e-mail valide.",
+    "required": "Ce champ est obligatoire.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protéger la nature",
+      "example": "Chaque appel programme exemple inclut un guide de conduite en montagne et un plan déchets."
+    },
+    "travel": {
+      "title": "Voyage à faible impact",
+      "example": "Les programmes examinent l’impact des déplacements, du camp et du matériel."
+    },
+    "access": {
+      "title": "Accessibilité et inclusion",
+      "example": "Prérequis, niveau et listes de matériel sont rédigés clairement."
+    },
+    "solidarity": {
+      "title": "Solidarité et respect",
+      "example": "La coopération avec les communautés locales de voie figure dans la checklist."
+    },
+    "fairness": {
+      "title": "Équité et responsabilité collective",
+      "example": "Places, coûts exemples et rôles sont indiqués ouvertement."
+    }
+  },
+  "footer": {
+    "rights": "École d’escalade de Téhéran",
+    "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
+    "sampleSites": "Liens des unités"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "heading": "404",
+    "lead": "Ce chemin n’existe pas ou a été déplacé.",
+    "home": "Retour à l’accueil"
+  }
+}

@@ -1,0 +1,81 @@
+---
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="tcs-container grid">
+    <div>
+      <p class="brand">{t.meta.siteName}</p>
+      <p class="muted">{t.meta.siteTagline}</p>
+    </div>
+    <div>
+      <p class="label">{t.footer.sampleSites}</p>
+      <ul>
+        <li><a href={t.units.alpine.url} rel="noopener noreferrer">{t.units.alpine.name}</a></li>
+        <li><a href={t.units.sport.url} rel="noopener noreferrer">{t.units.sport.name}</a></li>
+        <li><a href={t.units.ski.url} rel="noopener noreferrer">{t.units.ski.name}</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="muted small">
+        <a href={localePath(locale, "library")}>{t.nav.library}</a>
+        ·
+        <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
+      </p>
+      <p class="muted small">
+        {t.footer.photoCredit} —
+        <a
+          href="https://commons.wikimedia.org/wiki/File:981109-Tochal-IMG_0720-2.jpg"
+          rel="noopener noreferrer"
+          >Wikimedia</a
+        >
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    margin-top: var(--tcs-space-8);
+    padding-block: var(--tcs-space-7);
+    border-top: 1px solid var(--tcs-border);
+    background: color-mix(in srgb, var(--tcs-ink) 92%, #0b1218);
+    color: #d7e0e8;
+  }
+  .footer a {
+    color: #d7e0e8;
+  }
+  .grid {
+    display: grid;
+    gap: var(--tcs-space-5);
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+  .brand {
+    font-weight: 750;
+    margin: 0 0 0.35rem;
+  }
+  .muted {
+    color: #a7b6c4;
+    margin: 0.25rem 0;
+  }
+  .small {
+    font-size: 0.85rem;
+  }
+  .label {
+    margin: 0 0 0.5rem;
+    font-weight: 650;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.35rem;
+  }
+</style>

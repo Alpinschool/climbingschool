@@ -1,0 +1,73 @@
+---
+import {
+  localeMeta,
+  locales,
+  switchLocalePath,
+  type Locale,
+  type RouteKey,
+} from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  route: RouteKey;
+  label: string;
+}
+const { locale, route, label } = Astro.props;
+---
+<div class="lang">
+  <span class="lang-label" id="lang-label">{label}</span>
+  <ul class="lang-list" aria-labelledby="lang-label">
+    {
+      locales.map((code) => (
+        <li>
+          <a
+            href={switchLocalePath(code, route)}
+            hreflang={localeMeta[code].htmlLang}
+            lang={localeMeta[code].htmlLang}
+            aria-current={code === locale ? "page" : undefined}
+          >
+            {localeMeta[code].label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</div>
+
+<style>
+  .lang {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+  }
+  .lang-label {
+    font-size: 0.8rem;
+    color: var(--tcs-text-muted);
+  }
+  .lang-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+  }
+  .lang-list a {
+    display: inline-flex;
+    padding: 0.3rem 0.55rem;
+    border-radius: var(--tcs-radius-sm);
+    text-decoration: none;
+    color: var(--tcs-ink);
+    border: 1px solid transparent;
+    font-size: 0.85rem;
+  }
+  .lang-list a[aria-current="page"] {
+    border-color: var(--tcs-border);
+    background: white;
+    font-weight: 700;
+  }
+  .lang-list a:hover {
+    border-color: var(--tcs-border);
+  }
+</style>

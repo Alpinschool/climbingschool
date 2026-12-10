@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "siteName": "Teheraner Bergsteigerschule",
+    "siteTagline": "Ausbildung, Touren und verantwortungsvolle Bergpraxis"
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Über uns",
+    "courses": "Kurse",
+    "programs": "Tourenprogramme",
+    "reports": "Tourberichte",
+    "instructors": "Ausbilder",
+    "news": "News",
+    "library": "Bibliothek",
+    "contact": "Kontakt",
+    "units": "Fachbereiche",
+    "menu": "Menü",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache"
+  },
+  "units": {
+    "alpine": {
+      "name": "Alpin-Bereich",
+      "blurb": "Bergsteigen, Eis, Drytooling und lange Touren",
+      "url": "https://logbook.rocks"
+    },
+    "sport": {
+      "name": "Sportklettern-Bereich",
+      "blurb": "Fels, Hallen und Sportrouten",
+      "url": "https://sportclimbing.ir"
+    },
+    "ski": {
+      "name": "Skibergsteigen-Bereich",
+      "blurb": "Bergsteigen mit Ski und Skitouren",
+      "url": "https://skibergsteigen.ir"
+    }
+  },
+  "sample": {
+    "badge": "Beispieldaten",
+    "notice": "Dieser Abschnitt enthält klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
+  },
+  "states": {
+    "loading": "Wird geladen…",
+    "empty": "Noch nichts anzuzeigen.",
+    "error": "Laden fehlgeschlagen.",
+    "retry": "Erneut versuchen",
+    "noResults": "Keine Treffer für diese Suche."
+  },
+  "home": {
+    "title": "Teheraner Bergsteigerschule",
+    "description": "Verantwortungsvolle Ausbildung, nationale und internationale Tourenprogramme und ein klarer Weg in die Bergpraxis.",
+    "heroTitle": "Teheraner Bergsteigerschule",
+    "heroLead": "Eine Schule für Ausbildung, Planung markanter Touren und verantwortungsvolle Bergkultur.",
+    "ctaPrograms": "Tourenprogramme",
+    "ctaLibrary": "Skriptenbibliothek",
+    "ctaUnits": "Fachbereiche",
+    "unitsHeading": "Drei Fachbereiche",
+    "unitsLead": "Jeder Bereich behält die Identität seines Feldes und teilt Design und UX mit der Mutterseite.",
+    "programsHeading": "Ausbildung und Tourenprogramme",
+    "programsLead": "Neben Kursen plant und führt die Schule markante nationale und internationale Touren durch.",
+    "valuesHeading": "Werte, die wir üben",
+    "valuesLead": "Werte zeigen wir mit praktischen Beispielen in Programmen—nicht nur mit Slogans."
+  },
+  "about": {
+    "title": "Über die Schule",
+    "description": "Position der Schule zwischen Ausbildung und Tourenleitung.",
+    "heading": "Über die Teheraner Bergsteigerschule",
+    "lead": "Die Schule ist mehr als Zertifikate: Sie bildet aus, entwirft Touren und fördert gemeinsames Lernen.",
+    "body1": "Die Struktur führt klar zu Fachbereichen, Kursen, Touren, Berichten und Bibliothek.",
+    "body2": "Solange echte Details fehlen, bleiben Betriebsangaben als Beispiele markiert."
+  },
+  "courses": {
+    "title": "Kurse und Bildungsprogramme",
+    "description": "Beispielkurse (ersetzbar).",
+    "heading": "Kurse und Bildungsprogramme",
+    "lead": "Die Liste ist beispielhaft; Niveau, Daten und Plätze sind nicht endgültig."
+  },
+  "programs": {
+    "title": "Nationale und internationale Tourenprogramme",
+    "description": "Beispielprogramme und Ziele (ersetzbar).",
+    "heading": "Tourenprogramme",
+    "lead": "Markante Touren; Betriebsdetails bleiben bis zur Bestätigung Beispiele.",
+    "howToJoin": "So nehmen Sie teil",
+    "howToJoinBody": "Bei einem echten Aufruf erscheinen Anforderungen, Niveau und Plätze hier. Derzeit nur ein Beispielkontakt.",
+    "destinations": "Beispielziele"
+  },
+  "reports": {
+    "title": "Berichte abgeschlossener Touren",
+    "description": "Beispielstruktur für Tourberichte.",
+    "heading": "Tourberichte",
+    "lead": "Berichte erscheinen nach Abschluss. Die Einträge unten zeigen nur die Struktur."
+  },
+  "instructors": {
+    "title": "Ausbilder und Team",
+    "description": "Beispielprofile bis zu echten Angaben.",
+    "heading": "Ausbilder und Team",
+    "lead": "Profile sind Beispiele und ersetzbar; keine erfundenen Lebensläufe."
+  },
+  "news": {
+    "title": "News und Veranstaltungen",
+    "description": "Beispiel-News der Schule.",
+    "heading": "News und Veranstaltungen",
+    "lead": "Bis zu echten Meldungen erscheinen nur Layout und Beispiele."
+  },
+  "library": {
+    "title": "Skriptenbibliothek",
+    "description": "Durchsuchen der Skripten aus dem öffentlichen Spiegel-Repository.",
+    "heading": "Skriptenbibliothek",
+    "lead": "Der Katalog nutzt nur echte Metadaten—keine erfundenen Autoren oder Texte.",
+    "search": "Titel oder Kategorie suchen",
+    "category": "Kategorie",
+    "allCategories": "Alle Kategorien",
+    "availability": "Verfügbarkeit",
+    "hosted": "Gehostet",
+    "unavailable": "Am Ursprung nicht verfügbar",
+    "download": "Download",
+    "openSource": "Katalogquelle",
+    "size": "Größe",
+    "date": "Datum",
+    "type": "Typ",
+    "sourceNote": "Dateien kommen vom öffentlichen Spiegel. Die Schule beansprucht weder Eigentum noch Vertretung des Originalverlags; sie erleichtert stabilen Zugang zu einem öffentlichen Katalog.",
+    "syncError": "Katalog-Sync fehlgeschlagen. Später erneut versuchen.",
+    "count": "{n} Einträge"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "description": "Beispielkontakt bis zur Bestätigung.",
+    "heading": "Kontakt zur Schule",
+    "lead": "Das Formular prüft nur im Browser und ist an keinen Live-Dienst angebunden.",
+    "name": "Name",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "submit": "Beispiel senden",
+    "success": "Lokal akzeptiert (echter Versand noch nicht aktiv).",
+    "emailError": "Bitte gültige E-Mail eingeben.",
+    "required": "Pflichtfeld.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Echte Adresse und Telefon erscheinen nach Bestätigung."
+  },
+  "values": {
+    "nature": {
+      "title": "Natur schützen",
+      "example": "Jeder Beispiel-Aufruf enthält einen Bergverhaltensleitfaden und einen Abfallplan."
+    },
+    "travel": {
+      "title": "Reise mit geringem Einfluss",
+      "example": "Programme prüfen Anreise, Lager und Material und bevorzugen schonendere Optionen."
+    },
+    "access": {
+      "title": "Zugänglichkeit und Teilhabe",
+      "example": "Voraussetzungen, Niveau und Packlisten sind klar formuliert."
+    },
+    "solidarity": {
+      "title": "Solidarität und Respekt",
+      "example": "Zusammenarbeit mit lokalen Routengemeinschaften steht auf der Checkliste."
+    },
+    "fairness": {
+      "title": "Fairness und gemeinsame Verantwortung",
+      "example": "Beispielplätze, Kosten und Rollen werden offen genannt."
+    }
+  },
+  "footer": {
+    "rights": "Teheraner Bergsteigerschule",
+    "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
+    "sampleSites": "Bereichs-Links"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "heading": "404",
+    "lead": "Dieser Pfad existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
+  }
+}

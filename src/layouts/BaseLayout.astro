@@ -1,0 +1,75 @@
+---
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import {
+  defaultLocale,
+  getMessages,
+  localeMeta,
+  localePath,
+  locales,
+  type Locale,
+  type RouteKey,
+} from "../lib/i18n";
+import "../../packages/tcs-shared/styles/base.css";
+import "../styles/site.css";
+
+interface Props {
+  locale: Locale;
+  route: RouteKey;
+  title: string;
+  description: string;
+}
+const { locale, route, title, description } = Astro.props;
+const t = getMessages(locale);
+const meta = localeMeta[locale];
+const canonical = new URL(localePath(locale, route), Astro.site).toString();
+const pageTitle =
+  title === t.meta.siteName ? title : `${title} · ${t.meta.siteName}`;
+---
+<!doctype html>
+<html lang={meta.htmlLang} dir={meta.dir}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {
+      locales.map((code) => (
+        <link
+          rel="alternate"
+          hreflang={localeMeta[code].htmlLang}
+          href={new URL(localePath(code, route), Astro.site).toString()}
+        />
+      ))
+    }
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL(localePath(defaultLocale, route), Astro.site).toString()}
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.meta.siteName} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={meta.ogLocale} />
+    <meta property="og:image" content={new URL("/images/hero/tochal-winter.jpg", Astro.site).toString()} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <SiteHeader locale={locale} route={route} />
+    <main id="main">
+      <slot />
+    </main>
+    <SiteFooter locale={locale} />
+  </body>
+</html>

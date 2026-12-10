@@ -1,0 +1,29 @@
+---
+import SampleBadge from "../components/SampleBadge.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sampleInstructors } from "../data/sample";
+import { getMessages, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="instructors" title={t.instructors.title} description={t.instructors.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.instructors.heading}</h1>
+      <p class="tcs-lead">{t.instructors.lead}</p>
+      <p class="tcs-notice">{t.sample.notice}</p>
+      <div class="tcs-grid-3">
+        {
+          sampleInstructors.map((person) => (
+            <article class="tcs-card">
+              <div class="item-meta"><SampleBadge t={t} /></div>
+              <h2>{person.names[locale]}</h2>
+              <p class="tcs-lead">{person.roles[locale]}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>

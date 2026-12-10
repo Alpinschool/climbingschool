@@ -1,0 +1,91 @@
+---
+import SampleBadge from "../components/SampleBadge.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as const;
+---
+<BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
+  <section class="hero" aria-label={t.home.heroTitle}>
+    <div class="hero-media">
+      <img
+        src="/images/hero/tochal-winter.jpg"
+        width="1920"
+        height="1280"
+        alt={locale === "fa"
+          ? "قله توچال در زمستان، کوه‌های البرز بالای تهران"
+          : "Tochal peak in winter above Tehran"}
+        decoding="async"
+        fetchpriority="high"
+      />
+    </div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="tcs-eyebrow">{t.meta.siteTagline}</p>
+      <h1 class="tcs-display">{t.home.heroTitle}</h1>
+      <p class="hero-lead">{t.home.heroLead}</p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "programs")}>{t.home.ctaPrograms}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "library")}>{t.home.ctaLibrary}</a>
+        <a class="tcs-btn tcs-btn-ghost" href="#units">{t.home.ctaUnits}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tcs-section" id="units" aria-labelledby="units-heading">
+    <div class="tcs-container">
+      <h2 id="units-heading">{t.home.unitsHeading}</h2>
+      <p class="tcs-lead">{t.home.unitsLead}</p>
+      <div class="tcs-grid-3">
+        {
+          (["alpine", "sport", "ski"] as const).map((key) => (
+            <article class="tcs-card">
+              <h3>{t.units[key].name}</h3>
+              <p class="tcs-lead">{t.units[key].blurb}</p>
+              <a class="tcs-btn tcs-btn-ghost" href={t.units[key].url} rel="noopener noreferrer">
+                {t.units[key].name}
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="tcs-section" aria-labelledby="programs-heading">
+    <div class="tcs-container">
+      <h2 id="programs-heading">{t.home.programsHeading}</h2>
+      <p class="tcs-lead">{t.home.programsLead}</p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "courses")}>{t.nav.courses}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "programs")}>{t.nav.programs}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "reports")}>{t.nav.reports}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tcs-section" aria-labelledby="values-heading">
+    <div class="tcs-container">
+      <h2 id="values-heading">{t.home.valuesHeading}</h2>
+      <p class="tcs-lead">{t.home.valuesLead}</p>
+      <div class="value-list">
+        {
+          valueKeys.map((key) => (
+            <article>
+              <div class="item-meta">
+                <h3>{t.values[key].title}</h3>
+                <SampleBadge t={t} />
+              </div>
+              <p>{t.values[key].example}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>
