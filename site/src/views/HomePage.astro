@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
 import { hubUnitDeepLinks, unitUrl, type UnitId } from "../lib/sites";
@@ -94,10 +93,7 @@ const deepLinkLabels: Record<(typeof hubUnitDeepLinks)[number], string> = {
         {
           valueKeys.map((key) => (
             <article>
-              <div class="item-meta">
-                <h3>{t.values[key].title}</h3>
-                <SampleBadge t={t} />
-              </div>
+              <h3>{t.values[key].title}</h3>
               <p>{t.values[key].example}</p>
             </article>
           ))

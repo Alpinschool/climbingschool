@@ -21,20 +21,16 @@
   "units": {
     "alpine": {
       "name": "Alpine unit",
-      "blurb": "mountaineering, ice climbing, dry-tooling, big/long climbs, mixed climbs"
+      "blurb": "mountaineering, ice climbing, dry-tooling, big/long climbs and mixed climbs"
     },
     "sport": {
-      "name": "Sport climbing unit",
-      "blurb": "rock climbing, wall climbing, sport climbs"
+      "name": "Rock climbing and sport climbing unit",
+      "blurb": "rock climbing, wall climbing and sport climbs"
     },
     "ski": {
-      "name": "Ski mountaineering unit",
-      "blurb": "mountaineering with skis, skiing"
+      "name": "Mountain skiing unit",
+      "blurb": "mountaineering with skis and skiing"
     }
-  },
-  "sample": {
-    "badge": "Sample data",
-    "notice": "This section uses clearly marked, replaceable sample content and is not final until confirmed."
   },
   "states": {
     "loading": "Loading…",
@@ -45,59 +41,59 @@
   },
   "home": {
     "title": "Tehran Climbing School",
-    "description": "Training, domestic and international climb programs, and a clear path to specialized units and the library.",
+    "description": "Training, domestic and international climb programs, and a clear path to the three specialized units and the library.",
     "heroTitle": "Tehran Climbing School",
-    "heroLead": "A school for training, planning notable domestic and international climbs, and practicing the school's values.",
+    "heroLead": "Besides training, the school plans and runs notable domestic and international climbs for Iranian and other climbers.",
     "ctaPrograms": "Climb programs",
     "ctaLibrary": "Handout library",
     "ctaUnits": "Specialized units",
     "unitsHeading": "Three specialized units",
-    "unitsLead": "Each unit keeps its own field identity while staying consistent with the mother site in design and UX.",
+    "unitsLead": "Each unit has identity and content fitting its field, while staying consistent with the mother site in design and UX.",
     "programsHeading": "Training and climb programs",
-    "programsLead": "Beyond courses, the school plans and runs notable domestic and international climbs.",
+    "programsLead": "Besides training, the school plans and runs notable domestic and international climbs.",
     "valuesHeading": "Values we practice",
     "valuesLead": "We show values through practical examples in programs—not slogans alone."
   },
   "about": {
     "title": "About the school",
-    "description": "How Tehran Climbing School positions training and climb leadership.",
+    "description": "How Tehran Climbing School positions training and notable climb programs.",
     "heading": "About Tehran Climbing School",
-    "lead": "The school is more than certificates: it teaches, designs climbs, and builds shared learning.",
-    "body1": "Site structure gives a clear path to specialized units, courses, climb programs, reports, and the library.",
-    "body2": "Until real details are confirmed, operational facts stay marked as sample content."
+    "lead": "The school is not merely a training or certification center; it trains and plans and runs notable climbs.",
+    "body1": "Site structure gives a clear path to the three specialized units, courses, climb programs, reports, and the library.",
+    "body2": "This position is clear in the site structure, home page, and three specialized units."
   },
   "courses": {
     "title": "Courses and educational programs",
-    "description": "Sample courses for Tehran Climbing School (replaceable).",
+    "description": "Courses and educational programs of Tehran Climbing School.",
     "heading": "Courses and educational programs",
-    "lead": "The list below is sample content; level, dates, and capacity are not final."
+    "lead": "Course list with links to the related specialized unit."
   },
   "programs": {
     "title": "Domestic and international climb programs",
-    "description": "Sample climb programs and destinations (replaceable).",
+    "description": "Domestic and international climb programs of Tehran Climbing School.",
     "heading": "Climb programs",
-    "lead": "Notable domestic and international climbs; operational details remain sample until confirmed.",
+    "lead": "Notable domestic and international climbs and related destinations.",
     "howToJoin": "How to join a program",
-    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
-    "destinations": "Sample destinations"
+    "howToJoinBody": "Requirements, technical level, and capacity are published with each call. Use the contact path to follow up.",
+    "destinations": "Destinations"
   },
   "reports": {
     "title": "Reports of completed climbs",
-    "description": "Sample structure for completed climb reports.",
+    "description": "Reports of completed climbs.",
     "heading": "Climb reports",
-    "lead": "Reports publish after programs finish. Items below illustrate structure only."
+    "lead": "Reports are published after programs finish."
   },
   "instructors": {
     "title": "Instructors and staff",
-    "description": "Sample instructor profiles until real information is provided.",
+    "description": "Instructors and staff of Tehran Climbing School.",
     "heading": "Instructors and staff",
-    "lead": "Profiles are sample and replaceable; no fabricated résumés."
+    "lead": "Instructor profiles will appear here when real information is available."
   },
   "news": {
     "title": "News and events",
-    "description": "Sample news and events for the school.",
+    "description": "News and events of Tehran Climbing School.",
     "heading": "News and events",
-    "lead": "Until real news is published, only layout and sample items appear."
+    "lead": "News and events appear here when published."
   },
   "library": {
     "title": "Handout library",
@@ -121,46 +117,45 @@
   },
   "contact": {
     "title": "Contact",
-    "description": "Sample contact path until confirmed details are provided.",
-    "heading": "Contact the school",
-    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "description": "Contact Tehran Climbing School.",
+    "heading": "Contact us",
+    "lead": "The form validates in the browser and is not yet connected to a live delivery service.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
-    "submit": "Submit sample",
-    "success": "Accepted locally (real delivery is not enabled yet).",
+    "submit": "Submit",
+    "success": "Accepted locally.",
     "emailError": "Enter a valid email.",
     "required": "This field is required.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Real address and phone will appear here after confirmation."
+    "emailExample": "name@example.com"
   },
   "values": {
     "nature": {
       "title": "Protecting nature",
-      "example": "Each sample program call includes a mountain conduct guide and waste plan."
+      "example": "A nature behavior guide and attention to the environmental impact of programs."
     },
     "travel": {
-      "title": "Low-impact travel",
-      "example": "Programs review travel, camp, and gear impact and favor lower-impact options."
+      "title": "Low-impact travel and climbing",
+      "example": "Promoting responsible, low-impact travel and climbing."
     },
     "access": {
-      "title": "Accessibility and inclusion",
-      "example": "Prerequisites, level, and gear lists are written clearly so diverse participants can decide."
+      "title": "Accessibility",
+      "example": "Clear information for participants so nature and mountaineering experiences are more accessible to diverse people."
     },
     "solidarity": {
-      "title": "Solidarity and respect",
-      "example": "Working with local route communities and respecting host culture is part of the run checklist."
+      "title": "Cooperation and solidarity",
+      "example": "Cooperation, solidarity and respect among climbers, cultures and local communities."
     },
     "fairness": {
-      "title": "Fairness and shared responsibility",
-      "example": "Sample capacity, costs, and roles are stated openly; shared learning is part of review."
+      "title": "Fairness and collective responsibility",
+      "example": "Fairness, participation, learning and collective responsibility."
     }
   },
   "footer": {
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Unit links",
     "and": "and",
-    "partner": "Kavehrs.com"
+    "partner": "Kavehrs.com",
+    "unitLinks": "Unit links"
   },
   "notFound": {
     "title": "Page not found",

@@ -1,6 +1,6 @@
 # Mother-site architecture (phase 1)
 
-Authoritative owner brief: Project store `docs/site-brief.md`. Survey notes: Project store `internal/survey-and-architecture.md`.
+Authoritative owner brief: Project store `docs/site-brief-fa.md` (Persian verbatim). Unit wording: `internal/brief-wording.md` + `internal/unit-translations.md`. Survey notes: Project store `internal/survey-and-architecture.md`.
 
 ## Stack
 
@@ -24,9 +24,9 @@ Page views live in `src/views/*`; thin stubs under `src/pages/` select the local
 
 `packages/tcs-shared` — see `docs/shared-kit.md`.
 
-## Sample content
+## Listing content
 
-`src/data/sample.ts` — all marked sample. UI shows badges/notices.
+`src/data/listings.ts` — listing titles and links only. No invented dates, prices, capacity, levels, contacts, or named instructors.
 
 ## Library
 

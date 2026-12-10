@@ -36,7 +36,7 @@ describe("translation catalogs", () => {
       const messages = getMessages(locale);
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
       expect(messages.nav.library.length).toBeGreaterThan(0);
-      expect(messages.sample.badge.length).toBeGreaterThan(0);
+      expect((messages as { sample?: unknown }).sample).toBeUndefined();
     }
   });
 
