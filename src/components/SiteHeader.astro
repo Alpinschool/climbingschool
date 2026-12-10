@@ -1,0 +1,172 @@
+---
+import LanguageSwitcher from "./LanguageSwitcher.astro";
+import {
+  getMessages,
+  localePath,
+  type Locale,
+  type RouteKey,
+} from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  route: RouteKey;
+}
+const { locale, route } = Astro.props;
+const t = getMessages(locale);
+const links: { key: RouteKey; label: string }[] = [
+  { key: "about", label: t.nav.about },
+  { key: "courses", label: t.nav.courses },
+  { key: "programs", label: t.nav.programs },
+  { key: "reports", label: t.nav.reports },
+  { key: "instructors", label: t.nav.instructors },
+  { key: "news", label: t.nav.news },
+  { key: "library", label: t.nav.library },
+  { key: "contact", label: t.nav.contact },
+];
+---
+<a class="skip" href="#main">{t.nav.skip}</a>
+<header class="header">
+  <div class="tcs-container bar">
+    <a class="brand" href={localePath(locale, "home")}>
+      <span class="mark" aria-hidden="true"></span>
+      <span class="name">{t.meta.siteName}</span>
+    </a>
+    <button
+      class="menu-btn tcs-btn tcs-btn-ghost"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      data-menu-toggle
+    >
+      {t.nav.menu}
+    </button>
+    <nav class="nav" id="site-nav" data-nav>
+      <ul>
+        {
+          links.map((item) => (
+            <li>
+              <a
+                href={localePath(locale, item.key)}
+                aria-current={route === item.key ? "page" : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <LanguageSwitcher locale={locale} route={route} label={t.nav.language} />
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector("[data-menu-toggle]");
+  const nav = document.querySelector("[data-nav]");
+  btn?.addEventListener("click", () => {
+    const open = nav?.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+</script>
+
+<style>
+  .skip {
+    position: absolute;
+    inset-inline-start: 1rem;
+    top: -3rem;
+    background: white;
+    padding: 0.5rem 0.75rem;
+    z-index: 20;
+    border-radius: var(--tcs-radius-sm);
+  }
+  .skip:focus {
+    top: 0.75rem;
+  }
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+    background: color-mix(in srgb, var(--tcs-snow) 82%, transparent);
+    border-bottom: 1px solid var(--tcs-border);
+  }
+  .bar {
+    min-height: var(--tcs-header-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.65rem;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-decoration: none;
+    color: var(--tcs-ink);
+    font-weight: 750;
+    letter-spacing: -0.01em;
+  }
+  .mark {
+    width: 1.1rem;
+    height: 1.1rem;
+    border-radius: 0.25rem 0.25rem 0.55rem 0.55rem;
+    background:
+      linear-gradient(135deg, var(--tcs-ice), transparent 55%),
+      linear-gradient(180deg, var(--tcs-fir), var(--tcs-ink));
+    box-shadow: inset 0 -0.2rem 0 color-mix(in srgb, white 25%, transparent);
+  }
+  .name {
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  }
+  .menu-btn {
+    display: none;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.85rem;
+    margin: 0;
+    padding: 0;
+  }
+  .nav a {
+    text-decoration: none;
+    color: var(--tcs-text-muted);
+    font-size: 0.86rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  @media (max-width: 1100px) {
+    .menu-btn {
+      display: inline-flex;
+    }
+    .nav {
+      display: none;
+      position: absolute;
+      inset-inline: 0;
+      top: var(--tcs-header-h);
+      flex-direction: column;
+      align-items: stretch;
+      padding: 1rem;
+      background: color-mix(in srgb, white 94%, var(--tcs-mist));
+      border-bottom: 1px solid var(--tcs-border);
+      box-shadow: var(--tcs-shadow-soft);
+    }
+    .nav.open {
+      display: flex;
+    }
+    .nav ul {
+      flex-direction: column;
+    }
+  }
+  .nav a[aria-current="page"],
+  .nav a:hover {
+    color: var(--tcs-ink);
+  }
+</style>

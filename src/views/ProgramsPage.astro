@@ -1,0 +1,43 @@
+---
+import SampleBadge from "../components/SampleBadge.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sampleDestinations, samplePrograms } from "../data/sample";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="programs" title={t.programs.title} description={t.programs.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.programs.heading}</h1>
+      <p class="tcs-lead">{t.programs.lead}</p>
+      <p class="tcs-notice">{t.sample.notice}</p>
+      <div class="tcs-grid-3">
+        {
+          samplePrograms.map((program) => (
+            <article class="tcs-card">
+              <div class="item-meta"><SampleBadge t={t} /></div>
+              <h2>{program.titles[locale]}</h2>
+              <p class="tcs-lead">{program.dates[locale]}</p>
+            </article>
+          ))
+        }
+      </div>
+      <h2>{t.programs.destinations}</h2>
+      <div class="tcs-grid-3">
+        {
+          sampleDestinations.map((dest) => (
+            <article class="tcs-card">
+              <div class="item-meta"><SampleBadge t={t} /></div>
+              <h3>{dest.titles[locale]}</h3>
+            </article>
+          ))
+        }
+      </div>
+      <h2>{t.programs.howToJoin}</h2>
+      <p class="tcs-lead">{t.programs.howToJoinBody}</p>
+      <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "contact")}>{t.nav.contact}</a>
+    </div>
+  </section>
+</BaseLayout>

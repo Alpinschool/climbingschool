@@ -1,0 +1,209 @@
+@import "./tokens.css";
+
+@font-face {
+  font-family: "Estedad";
+  src: url("/fonts/estedad/Estedad-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--tcs-text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, color-mix(in srgb, var(--tcs-ice) 28%, transparent), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, color-mix(in srgb, var(--tcs-fir) 16%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--tcs-mist), var(--tcs-snow) 40%, #eef3f6);
+  font-family: var(--tcs-font-latin);
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="fa"] body,
+html[lang="ar"] body {
+  font-family: var(--tcs-font-fa);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--tcs-fir-deep);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--tcs-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--tcs-focus);
+  outline-offset: 2px;
+}
+
+.tcs-container {
+  width: min(100% - 2rem, var(--tcs-max));
+  margin-inline: auto;
+}
+
+.tcs-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tcs-space-2);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--tcs-text-muted);
+}
+
+.tcs-sample {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--tcs-rope) 22%, white);
+  color: #5c431f;
+  font-size: 0.75rem;
+  font-weight: 650;
+  border: 1px solid color-mix(in srgb, var(--tcs-rope) 45%, transparent);
+}
+
+.tcs-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: var(--tcs-radius-md);
+  padding: 0.75rem 1.15rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition:
+    transform var(--tcs-dur) var(--tcs-ease),
+    background var(--tcs-dur) var(--tcs-ease),
+    color var(--tcs-dur) var(--tcs-ease),
+    border-color var(--tcs-dur) var(--tcs-ease);
+}
+
+.tcs-btn:active {
+  transform: translateY(1px);
+}
+
+.tcs-btn-primary {
+  background: var(--tcs-fir);
+  color: var(--tcs-accent-contrast);
+}
+
+.tcs-btn-primary:hover {
+  background: var(--tcs-fir-deep);
+  color: var(--tcs-accent-contrast);
+}
+
+.tcs-btn-ghost {
+  background: color-mix(in srgb, white 70%, transparent);
+  border-color: var(--tcs-border);
+  color: var(--tcs-ink);
+}
+
+.tcs-btn-ghost:hover {
+  background: white;
+}
+
+.tcs-card {
+  background: color-mix(in srgb, white 88%, transparent);
+  border: 1px solid var(--tcs-border);
+  border-radius: var(--tcs-radius-lg);
+  padding: var(--tcs-space-5);
+  box-shadow: var(--tcs-shadow-soft);
+}
+
+/* Ensure [hidden] wins over component display rules (e.g. library filters). */
+[hidden] {
+  display: none !important;
+}
+
+.tcs-card a.stretched {
+  text-decoration: none;
+  color: inherit;
+}
+
+.tcs-status {
+  border: 1px dashed var(--tcs-border);
+  border-radius: var(--tcs-radius-md);
+  padding: var(--tcs-space-5);
+  background: color-mix(in srgb, white 65%, transparent);
+  color: var(--tcs-text-muted);
+}
+
+.tcs-status[data-tone="error"] {
+  border-color: color-mix(in srgb, var(--tcs-danger) 45%, transparent);
+  color: var(--tcs-danger);
+}
+
+.tcs-grid-3 {
+  display: grid;
+  gap: var(--tcs-space-5);
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.tcs-section {
+  padding-block: var(--tcs-space-7);
+}
+
+.tcs-section h2 {
+  font-family: var(--tcs-font-latin-display);
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  line-height: 1.2;
+  margin: 0 0 var(--tcs-space-3);
+}
+
+html[lang="fa"] .tcs-section h2,
+html[lang="ar"] .tcs-section h2,
+html[lang="fa"] .tcs-display,
+html[lang="ar"] .tcs-display {
+  font-family: var(--tcs-font-fa);
+}
+
+.tcs-lead {
+  color: var(--tcs-text-muted);
+  max-width: 42rem;
+  margin: 0 0 var(--tcs-space-5);
+}
+
+.tcs-notice {
+  margin: 0 0 var(--tcs-space-5);
+  padding: var(--tcs-space-3) var(--tcs-space-4);
+  border-inline-start: 3px solid var(--tcs-rope);
+  background: color-mix(in srgb, var(--tcs-rope) 10%, white);
+  color: #4d3a1d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

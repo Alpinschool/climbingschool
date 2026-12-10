@@ -1,0 +1,56 @@
+---
+import type { Messages } from "../lib/i18n";
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+<form class="contact-form" data-contact-form novalidate>
+  <label>
+    {t.contact.name}
+    <input name="name" required autocomplete="name" />
+    <p class="form-error" data-error-for="name" hidden>{t.contact.required}</p>
+  </label>
+  <label>
+    {t.contact.email}
+    <input name="email" type="email" required autocomplete="email" placeholder={t.contact.placeholderEmail} />
+    <p class="form-error" data-error-for="email" hidden>{t.contact.emailError}</p>
+  </label>
+  <label>
+    {t.contact.message}
+    <textarea name="message" rows="5" required></textarea>
+    <p class="form-error" data-error-for="message" hidden>{t.contact.required}</p>
+  </label>
+  <button class="tcs-btn tcs-btn-primary" type="submit">{t.contact.submit}</button>
+  <p class="form-success" data-success hidden>{t.contact.success}</p>
+</form>
+
+<script>
+  const form = document.querySelector("[data-contact-form]");
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!(form instanceof HTMLFormElement)) return;
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const message = String(data.get("message") || "").trim();
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    const setError = (field, show) => {
+      const el = form.querySelector(`[data-error-for="${field}"]`);
+      el?.toggleAttribute("hidden", !show);
+    };
+
+    setError("name", !name);
+    setError("email", !emailOk);
+    setError("message", !message);
+
+    const success = form.querySelector("[data-success]");
+    if (!name || !emailOk || !message) {
+      success?.setAttribute("hidden", "");
+      return;
+    }
+    success?.removeAttribute("hidden");
+    form.reset();
+  });
+</script>

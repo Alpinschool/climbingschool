@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getMessages, localePath } from "../lib/i18n";
+const locale = "fa";
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="home" title={t.notFound.title} description={t.notFound.lead}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.notFound.heading}</h1>
+      <p class="tcs-lead">{t.notFound.lead}</p>
+      <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "home")}>{t.notFound.home}</a>
+    </div>
+  </section>
+</BaseLayout>

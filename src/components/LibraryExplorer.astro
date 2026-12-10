@@ -1,0 +1,165 @@
+---
+import type { Messages } from "../lib/i18n";
+import {
+  formatBytes,
+  publicFileUrl,
+  uniqueCategories,
+  type LibraryManifest,
+} from "../lib/library";
+
+interface Props {
+  t: Messages;
+  manifest: LibraryManifest & { files_base?: string };
+}
+const { t, manifest } = Astro.props;
+const categories = uniqueCategories(manifest.files);
+const filesBase = manifest.files_base || "https://alpinschool.github.io/msfi-library";
+const initialError = manifest.sync_status === "empty";
+---
+<section class="tcs-section" aria-labelledby="library-heading">
+  <div class="tcs-container">
+    <p class="tcs-notice">{t.library.sourceNote}</p>
+    {
+      initialError ? (
+        <div class="tcs-status" data-tone="error" data-library-status>
+          <p>{t.library.syncError}</p>
+          <button class="tcs-btn tcs-btn-ghost" type="button" data-library-retry>
+            {t.states.retry}
+          </button>
+        </div>
+      ) : (
+        <div data-library-root>
+          <div class="library-toolbar">
+            <label>
+              <span class="visually-hidden">{t.library.search}</span>
+              <input
+                type="search"
+                name="q"
+                placeholder={t.library.search}
+                data-library-q
+                autocomplete="off"
+              />
+            </label>
+            <label>
+              <span class="visually-hidden">{t.library.category}</span>
+              <select data-library-category>
+                <option value="">{t.library.allCategories}</option>
+                {categories.map((cat) => (
+                  <option value={cat}>{cat}</option>
+                ))}
+              </select>
+            </label>
+            <p class="count" data-library-count>
+              {t.library.count.replace("{n}", String(manifest.files.length))}
+            </p>
+          </div>
+          <div class="library-results" data-library-results>
+            {
+              manifest.files.map((file) => {
+                const href = publicFileUrl(filesBase, file.hosted_path);
+                const hosted = file.availability === "hosted" && href;
+                return (
+                  <article
+                    class="tcs-card library-item"
+                    data-title={file.title}
+                    data-category={file.category}
+                    data-id={file.id}
+                  >
+                    <h3>{file.title}</h3>
+                    <div class="meta">
+                      <span>{file.category}</span>
+                      <span>{t.library.date}: {file.date || "—"}</span>
+                      <span>{t.library.size}: {formatBytes(file.size)}</span>
+                      <span>
+                        {t.library.availability}:{" "}
+                        {file.availability === "hosted"
+                          ? t.library.hosted
+                          : t.library.unavailable}
+                      </span>
+                    </div>
+                    {hosted ? (
+                      <a href={href} rel="noopener noreferrer">
+                        {t.library.download}
+                      </a>
+                    ) : (
+                      <span class="tcs-status">{t.library.unavailable}</span>
+                    )}
+                  </article>
+                );
+              })
+            }
+          </div>
+          <div class="tcs-status" hidden data-library-empty>
+            {t.states.noResults}
+          </div>
+        </div>
+      )
+    }
+    {
+      manifest.sync_status === "fallback" && (
+        <p class="tcs-notice">{t.sample.notice}</p>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .count {
+    margin: 0;
+    align-self: center;
+    color: var(--tcs-text-muted);
+    font-weight: 600;
+  }
+  .library-item h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+</style>
+
+<script define:vars={{ countTemplate: t.library.count }}>
+  const root = document.querySelector("[data-library-root]");
+  const q = document.querySelector("[data-library-q]");
+  const category = document.querySelector("[data-library-category]");
+  const results = document.querySelector("[data-library-results]");
+  const empty = document.querySelector("[data-library-empty]");
+  const countEl = document.querySelector("[data-library-count]");
+  const retry = document.querySelector("[data-library-retry]");
+
+  function applyFilter() {
+    if (!results) return;
+    const query = (q?.value || "").trim().toLowerCase();
+    const cat = category?.value || "";
+    let visible = 0;
+    for (const item of results.querySelectorAll(".library-item")) {
+      const title = (item.getAttribute("data-title") || "").toLowerCase();
+      const itemCat = item.getAttribute("data-category") || "";
+      const id = (item.getAttribute("data-id") || "").toLowerCase();
+      const okCat = !cat || cat === itemCat;
+      const okQuery =
+        !query ||
+        title.includes(query) ||
+        itemCat.toLowerCase().includes(query) ||
+        id.includes(query);
+      const show = okCat && okQuery;
+      item.toggleAttribute("hidden", !show);
+      if (show) visible += 1;
+    }
+    if (countEl) countEl.textContent = countTemplate.replace("{n}", String(visible));
+    empty?.toggleAttribute("hidden", visible !== 0);
+  }
+
+  q?.addEventListener("input", applyFilter);
+  category?.addEventListener("change", applyFilter);
+  retry?.addEventListener("click", () => window.location.reload());
+</script>

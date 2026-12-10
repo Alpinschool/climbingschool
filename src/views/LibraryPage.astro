@@ -1,0 +1,25 @@
+---
+import LibraryExplorer from "../components/LibraryExplorer.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import library from "../data/library.json";
+import { getMessages, type Locale } from "../lib/i18n";
+import type { LibraryManifest } from "../lib/library";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const manifest = library as LibraryManifest & { files_base?: string };
+---
+<BaseLayout locale={locale} route="library" title={t.library.title} description={t.library.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.library.heading}</h1>
+      <p class="tcs-lead">{t.library.lead}</p>
+      <p>
+        <a href="https://github.com/Alpinschool/msfi-library" rel="noopener noreferrer">
+          {t.library.openSource}
+        </a>
+      </p>
+    </div>
+  </section>
+  <LibraryExplorer t={t} manifest={manifest} />
+</BaseLayout>
