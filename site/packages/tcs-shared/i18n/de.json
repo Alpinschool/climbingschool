@@ -21,18 +21,15 @@
   "units": {
     "alpine": {
       "name": "Alpin-Fachbereich",
-      "blurb": "Bergsteigen, Eis, Drytooling und lange Touren",
-      "url": "https://logbook.rocks"
+      "blurb": "Bergsteigen, Eis, Drytooling und lange Touren"
     },
     "sport": {
       "name": "Fachbereich Sportklettern",
-      "blurb": "Felsklettern, Hallenklettern und Sportklettern",
-      "url": "https://sportclimbing.ir"
+      "blurb": "Felsklettern, Hallenklettern und Sportklettern"
     },
     "ski": {
       "name": "Fachbereich Skibergsteigen",
-      "blurb": "Bergsteigen mit Ski und Skitouren",
-      "url": "https://skibergsteigen.ir"
+      "blurb": "Bergsteigen mit Ski und Skitouren"
     }
   },
   "sample": {
@@ -169,5 +166,14 @@
     "heading": "404",
     "lead": "Dieser Pfad existiert nicht oder wurde verschoben.",
     "home": "Zur Startseite"
+  },
+  "cross": {
+    "home": "Fachbereich-Startseite",
+    "disciplines": "Disziplinen",
+    "courses": "Kurse",
+    "programs": "Tourenprogramme",
+    "reports": "Tourenberichte",
+    "related": "Zugehöriger Fachbereich",
+    "openOnSection": "Im Fachbereich"
   }
 }

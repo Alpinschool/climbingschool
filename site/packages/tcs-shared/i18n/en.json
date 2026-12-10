@@ -21,18 +21,15 @@
   "units": {
     "alpine": {
       "name": "Alpine section",
-      "blurb": "Mountaineering, ice, dry-tooling, and long climbs",
-      "url": "https://logbook.rocks"
+      "blurb": "Mountaineering, ice, dry-tooling, and long climbs"
     },
     "sport": {
       "name": "Sport climbing section",
-      "blurb": "Natural rock, indoor climbing, and sport climbing",
-      "url": "https://sportclimbing.ir"
+      "blurb": "Natural rock, indoor climbing, and sport climbing"
     },
     "ski": {
       "name": "Ski mountaineering section",
-      "blurb": "Mountaineering on skis and mountain skiing",
-      "url": "https://skibergsteigen.ir"
+      "blurb": "Mountaineering on skis and mountain skiing"
     }
   },
   "sample": {
@@ -169,5 +166,14 @@
     "heading": "404",
     "lead": "This path does not exist or has moved.",
     "home": "Back home"
+  },
+  "cross": {
+    "home": "Section home",
+    "disciplines": "Disciplines",
+    "courses": "Courses",
+    "programs": "Climb programs",
+    "reports": "Climb reports",
+    "related": "Related section",
+    "openOnSection": "On the specialized section"
   }
 }

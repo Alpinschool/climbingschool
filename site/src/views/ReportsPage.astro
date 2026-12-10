@@ -3,6 +3,7 @@ import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleReports } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
+import { unitUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -23,6 +24,13 @@ const t = getMessages(locale);
                 <div class="item-meta"><SampleBadge t={t} /></div>
                 <h2>{report.titles[locale]}</h2>
                 <p class="tcs-lead">{report.summaries[locale]}</p>
+                <p class="related">
+                  <span>{t.cross.related}:</span>
+                  {" "}
+                  <a href={unitUrl(report.unit, locale, "reports")}>
+                    {t.units[report.unit].name} — {t.cross.reports}
+                  </a>
+                </p>
               </article>
             ))}
           </div>
@@ -31,3 +39,14 @@ const t = getMessages(locale);
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .related {
+    margin: 0.85rem 0 0;
+    font-size: 0.92rem;
+  }
+  .related a {
+    font-weight: 650;
+    color: var(--tcs-fir);
+  }
+</style>

@@ -1,11 +1,20 @@
 ---
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { hubUnitDeepLinks, unitUrl, type UnitId } from "../lib/sites";
+
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const year = new Date().getFullYear();
+const units: UnitId[] = ["alpine", "sport", "ski"];
+const deepLinkLabels: Record<(typeof hubUnitDeepLinks)[number], string> = {
+  disciplines: t.cross.disciplines,
+  courses: t.cross.courses,
+  programs: t.cross.programs,
+  reports: t.cross.reports,
+};
 ---
 <footer class="footer">
   <div class="tcs-container grid">
@@ -16,9 +25,21 @@ const year = new Date().getFullYear();
     <div>
       <p class="label">{t.footer.sampleSites}</p>
       <ul>
-        <li><a href={t.units.alpine.url} rel="noopener noreferrer">{t.units.alpine.name}</a></li>
-        <li><a href={t.units.sport.url} rel="noopener noreferrer">{t.units.sport.name}</a></li>
-        <li><a href={t.units.ski.url} rel="noopener noreferrer">{t.units.ski.name}</a></li>
+        {
+          units.map((key) => (
+            <li class="unit-block">
+              <a href={unitUrl(key, locale, "home")}>{t.units[key].name}</a>
+              <span class="deep">
+                {hubUnitDeepLinks.map((route, index) => (
+                  <>
+                    {index > 0 ? " · " : ""}
+                    <a href={unitUrl(key, locale, route)}>{deepLinkLabels[route]}</a>
+                  </>
+                ))}
+              </span>
+            </li>
+          ))
+        }
       </ul>
     </div>
     <div>
@@ -76,6 +97,17 @@ const year = new Date().getFullYear();
     margin: 0;
     padding: 0;
     display: grid;
-    gap: 0.35rem;
+    gap: 0.65rem;
+  }
+  .unit-block {
+    display: grid;
+    gap: 0.2rem;
+  }
+  .deep {
+    font-size: 0.82rem;
+    color: #a7b6c4;
+  }
+  .deep a {
+    color: #c5d2de;
   }
 </style>

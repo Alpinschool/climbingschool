@@ -21,18 +21,15 @@
   "units": {
     "alpine": {
       "name": "Section alpine",
-      "blurb": "Alpinisme, glace, dry-tooling et grandes voies",
-      "url": "https://logbook.rocks"
+      "blurb": "Alpinisme, glace, dry-tooling et grandes voies"
     },
     "sport": {
       "name": "Section d’escalade sportive",
-      "blurb": "Escalade sur rocher, escalade en SAE, et escalade sportive",
-      "url": "https://sportclimbing.ir"
+      "blurb": "Escalade sur rocher, escalade en SAE, et escalade sportive"
     },
     "ski": {
       "name": "Section ski-alpinisme",
-      "blurb": "Alpinisme à skis et ski de montagne",
-      "url": "https://skibergsteigen.ir"
+      "blurb": "Alpinisme à skis et ski de montagne"
     }
   },
   "sample": {
@@ -169,5 +166,14 @@
     "heading": "404",
     "lead": "Ce chemin n’existe pas ou a été déplacé.",
     "home": "Retour à l’accueil"
+  },
+  "cross": {
+    "home": "Accueil de la section",
+    "disciplines": "Disciplines",
+    "courses": "Cours",
+    "programs": "Programmes de course",
+    "reports": "Comptes rendus",
+    "related": "Section associée",
+    "openOnSection": "Sur la section spécialisée"
   }
 }

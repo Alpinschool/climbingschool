@@ -1,8 +1,11 @@
+import type { UnitId } from "../lib/sites";
+
 /** All entries are replaceable sample content — never present as final. */
 export const sampleCourses = [
   {
     id: "course-alpine-intro",
     sample: true,
+    unit: "alpine" as UnitId,
     titles: {
       fa: "آشنایی با کوهنوردی آلپی (نمونه)",
       en: "Intro to alpine mountaineering (sample)",
@@ -21,6 +24,7 @@ export const sampleCourses = [
   {
     id: "course-sport-safety",
     sample: true,
+    unit: "sport" as UnitId,
     titles: {
       fa: "ایمنی در سنگ‌نوردی ورزشی (نمونه)",
       en: "Sport climbing safety (sample)",
@@ -39,6 +43,7 @@ export const sampleCourses = [
   {
     id: "course-ski-tour",
     sample: true,
+    unit: "ski" as UnitId,
     titles: {
       fa: "مبانی کوهنوردی با اسکی (نمونه)",
       en: "Ski mountaineering basics (sample)",
@@ -60,6 +65,7 @@ export const samplePrograms = [
   {
     id: "prog-alborz",
     sample: true,
+    unit: "alpine" as UnitId,
     region: "domestic",
     titles: {
       fa: "صعود آموزشی رشته‌کوه البرز (نمونه)",
@@ -79,6 +85,7 @@ export const samplePrograms = [
   {
     id: "prog-intl",
     sample: true,
+    unit: "alpine" as UnitId,
     region: "international",
     titles: {
       fa: "برنامه صعود بین‌المللی نمونه",
@@ -126,6 +133,7 @@ export const sampleReports = [
   {
     id: "rep-1",
     sample: true,
+    unit: "alpine" as UnitId,
     titles: {
       fa: "گزارش نمونه: صعود یک‌روزه آموزشی",
       en: "Sample report: one-day training climb",
