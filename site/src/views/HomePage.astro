@@ -2,6 +2,7 @@
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { hubUnitDeepLinks, unitUrl, type UnitId } from "../lib/sites";
 
 interface Props {
   locale: Locale;
@@ -9,6 +10,13 @@ interface Props {
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as const;
+const units: UnitId[] = ["alpine", "sport", "ski"];
+const deepLinkLabels: Record<(typeof hubUnitDeepLinks)[number], string> = {
+  disciplines: t.cross.disciplines,
+  courses: t.cross.courses,
+  programs: t.cross.programs,
+  reports: t.cross.reports,
+};
 ---
 <BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
   <section class="hero" aria-label={t.home.heroTitle}>
@@ -43,13 +51,22 @@ const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as co
       <p class="tcs-lead">{t.home.unitsLead}</p>
       <div class="tcs-grid-3">
         {
-          (["alpine", "sport", "ski"] as const).map((key) => (
+          units.map((key) => (
             <article class="tcs-card">
               <h3>{t.units[key].name}</h3>
               <p class="tcs-lead">{t.units[key].blurb}</p>
-              <a class="tcs-btn tcs-btn-ghost" href={t.units[key].url} rel="noopener noreferrer">
-                {t.units[key].name}
+              <a class="tcs-btn tcs-btn-ghost" href={unitUrl(key, locale, "home")}>
+                {t.cross.home}
               </a>
+              <ul class="unit-deep-links">
+                {hubUnitDeepLinks.map((route) => (
+                  <li>
+                    <a href={unitUrl(key, locale, route)}>
+                      {deepLinkLabels[route]}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </article>
           ))
         }
@@ -89,3 +106,21 @@ const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as co
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .unit-deep-links {
+    list-style: none;
+    margin: 0.85rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.85rem;
+  }
+  .unit-deep-links a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--tcs-fir);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+</style>
