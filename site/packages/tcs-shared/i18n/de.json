@@ -157,9 +157,10 @@
     }
   },
   "footer": {
-    "rights": "Teheraner Bergsteigerschule",
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Fachbereich-Links"
+    "sampleSites": "Fachbereich-Links",
+    "and": "und",
+    "partner": "Kavehrs.com"
   },
   "notFound": {
     "title": "Seite nicht gefunden",

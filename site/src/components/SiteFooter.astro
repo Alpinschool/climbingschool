@@ -1,6 +1,11 @@
 ---
 import { getMessages, localePath, type Locale } from "../lib/i18n";
-import { hubUnitDeepLinks, unitUrl, type UnitId } from "../lib/sites";
+import {
+  hubUnitDeepLinks,
+  partnerOrigin,
+  unitUrl,
+  type UnitId,
+} from "../lib/sites";
 
 interface Props {
   locale: Locale;
@@ -15,6 +20,7 @@ const deepLinkLabels: Record<(typeof hubUnitDeepLinks)[number], string> = {
   programs: t.cross.programs,
   reports: t.cross.reports,
 };
+const homeHref = localePath(locale, "home");
 ---
 <footer class="footer">
   <div class="tcs-container grid">
@@ -43,7 +49,12 @@ const deepLinkLabels: Record<(typeof hubUnitDeepLinks)[number], string> = {
       </ul>
     </div>
     <div>
-      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="muted">
+        © {year}{" "}
+        <a href={homeHref}>{t.meta.siteName}</a>
+        {" "}{t.footer.and}{" "}
+        <a href={partnerOrigin} rel="noopener noreferrer">{t.footer.partner}</a>
+      </p>
       <p class="muted small">
         <a href={localePath(locale, "library")}>{t.nav.library}</a>
         ·

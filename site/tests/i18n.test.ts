@@ -39,4 +39,20 @@ describe("translation catalogs", () => {
       expect(messages.sample.badge.length).toBeGreaterThan(0);
     }
   });
+
+  it("keeps the Kavehrs footer credit wording per locale", () => {
+    const conjunctions = {
+      fa: "و",
+      en: "and",
+      ar: "و",
+      fr: "et",
+      de: "und",
+    } as const;
+    for (const locale of locales) {
+      const messages = getMessages(locale);
+      expect(messages.footer.partner).toBe("Kavehrs.com");
+      expect(messages.footer.and).toBe(conjunctions[locale]);
+      expect((messages.footer as { rights?: string }).rights).toBeUndefined();
+    }
+  });
 });

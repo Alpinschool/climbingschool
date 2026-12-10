@@ -8,6 +8,9 @@ export const siteOrigins = {
   ski: "https://skibergsteigen.ir",
 } as const;
 
+/** Partner credit in the site footer (exact brand spelling). */
+export const partnerOrigin = "https://www.kavehrs.com" as const;
+
 export type SiteId = keyof typeof siteOrigins;
 export type UnitId = Exclude<SiteId, "mother">;
 

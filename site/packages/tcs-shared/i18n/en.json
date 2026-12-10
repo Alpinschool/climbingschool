@@ -157,9 +157,10 @@
     }
   },
   "footer": {
-    "rights": "Tehran Climbing School",
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Section links"
+    "sampleSites": "Section links",
+    "and": "and",
+    "partner": "Kavehrs.com"
   },
   "notFound": {
     "title": "Page not found",

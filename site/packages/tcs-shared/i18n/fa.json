@@ -157,9 +157,10 @@
     }
   },
   "footer": {
-    "rights": "مدرسه کوهنوردی تهران",
     "photoCredit": "عکس پس‌زمینه قله توچال: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "پیوند بخش‌ها"
+    "sampleSites": "پیوند بخش‌ها",
+    "and": "و",
+    "partner": "Kavehrs.com"
   },
   "notFound": {
     "title": "صفحه پیدا نشد",
