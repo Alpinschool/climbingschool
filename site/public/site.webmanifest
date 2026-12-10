@@ -1,0 +1,17 @@
+{
+  "name": "Tehran Climbing School",
+  "short_name": "TCS",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#15202b",
+  "background_color": "#f3f6f8",
+  "display": "standalone",
+  "start_url": "/",
+  "lang": "fa",
+  "dir": "rtl"
+}

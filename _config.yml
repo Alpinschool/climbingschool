@@ -1,0 +1,16 @@
+# Legacy GitHub Pages (branch main, path /) uses jekyll-build-pages.
+# Publish the prebuilt static site at repo root; keep Astro source under site/.
+title: Tehran Climbing School
+exclude:
+  - site
+  - .github
+  - .git
+  - README.md
+  - LICENSE
+  - AGENTS.md
+  - docs
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+plugins: []
