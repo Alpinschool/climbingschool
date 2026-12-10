@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Teheraner Bergsteigerschule",
-    "siteTagline": "Ausbildung, Touren und verantwortungsvolle Bergpraxis"
+    "siteTagline": "Ausbildung und Tourenprogramme"
   },
   "nav": {
     "home": "Start",
@@ -13,23 +13,23 @@
     "news": "News",
     "library": "Bibliothek",
     "contact": "Kontakt",
-    "units": "Fachbereiche",
+    "units": "Spezialisierte Einheiten",
     "menu": "Menü",
     "skip": "Zum Inhalt springen",
     "language": "Sprache"
   },
   "units": {
     "alpine": {
-      "name": "Alpin-Fachbereich",
-      "blurb": "Bergsteigen, Eis, Drytooling und lange Touren"
+      "name": "Alpin-Einheit",
+      "blurb": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren, Mixedklettern"
     },
     "sport": {
-      "name": "Fachbereich Sportklettern",
-      "blurb": "Felsklettern, Hallenklettern und Sportklettern"
+      "name": "Sportkletter-Einheit",
+      "blurb": "Felsklettern, Hallenklettern, Sportrouten"
     },
     "ski": {
-      "name": "Fachbereich Skibergsteigen",
-      "blurb": "Bergsteigen mit Ski und Skitouren"
+      "name": "Skibergsteigen-Einheit",
+      "blurb": "Bergsteigen mit Ski, Skifahren"
     }
   },
   "sample": {
@@ -45,14 +45,14 @@
   },
   "home": {
     "title": "Teheraner Bergsteigerschule",
-    "description": "Verantwortungsvolle Ausbildung, nationale und internationale Tourenprogramme und ein klarer Weg in die Bergpraxis.",
+    "description": "Ausbildung, nationale und internationale Tourenprogramme sowie ein klarer Weg zu spezialisierten Einheiten und zur Bibliothek.",
     "heroTitle": "Teheraner Bergsteigerschule",
-    "heroLead": "Eine Schule für Ausbildung, Planung markanter Touren und verantwortungsvolle Bergkultur.",
+    "heroLead": "Eine Schule für Ausbildung, Planung bedeutender nationaler und internationaler Touren und gelebte Schulwerte.",
     "ctaPrograms": "Tourenprogramme",
     "ctaLibrary": "Skriptenbibliothek",
-    "ctaUnits": "Fachbereiche",
-    "unitsHeading": "Drei Fachbereiche",
-    "unitsLead": "Jeder Fachbereich behält die Identität seines Feldes und teilt Design und UX mit der Mutterseite.",
+    "ctaUnits": "Spezialisierte Einheiten",
+    "unitsHeading": "Drei spezialisierte Einheiten",
+    "unitsLead": "Jede Einheit behält die Identität ihres Feldes und bleibt in Design und UX mit der Mutterseite konsistent.",
     "programsHeading": "Ausbildung und Tourenprogramme",
     "programsLead": "Neben Kursen plant und führt die Schule markante nationale und internationale Touren durch.",
     "valuesHeading": "Werte, die wir üben",
@@ -63,7 +63,7 @@
     "description": "Position der Schule zwischen Ausbildung und Tourenleitung.",
     "heading": "Über die Teheraner Bergsteigerschule",
     "lead": "Die Schule ist mehr als Zertifikate: Sie bildet aus, entwirft Touren und fördert gemeinsames Lernen.",
-    "body1": "Die Struktur führt klar zu Fachbereichen, Kursen, Touren, Berichten und Bibliothek.",
+    "body1": "Die Struktur führt klar zu spezialisierten Einheiten, Kursen, Touren, Berichten und Bibliothek.",
     "body2": "Solange echte Details fehlen, bleiben Betriebsangaben als Beispiele markiert."
   },
   "courses": {
@@ -158,7 +158,7 @@
   },
   "footer": {
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Fachbereich-Links",
+    "sampleSites": "Einheiten-Links",
     "and": "und",
     "partner": "Kavehrs.com"
   },
@@ -169,12 +169,12 @@
     "home": "Zur Startseite"
   },
   "cross": {
-    "home": "Fachbereich-Startseite",
+    "home": "Einheit-Startseite",
     "disciplines": "Disziplinen",
     "courses": "Kurse",
     "programs": "Tourenprogramme",
     "reports": "Tourenberichte",
-    "related": "Zugehöriger Fachbereich",
-    "openOnSection": "Im Fachbereich"
+    "related": "Zugehörige Einheit",
+    "openOnSection": "In der spezialisierten Einheit"
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Tehran Climbing School",
-    "siteTagline": "Training, climbs, and responsible mountain craft"
+    "siteTagline": "Training and climb programs"
   },
   "nav": {
     "home": "Home",
@@ -13,23 +13,23 @@
     "news": "News",
     "library": "Library",
     "contact": "Contact",
-    "units": "Specialized sections",
+    "units": "Specialized units",
     "menu": "Menu",
     "skip": "Skip to content",
     "language": "Language"
   },
   "units": {
     "alpine": {
-      "name": "Alpine section",
-      "blurb": "Mountaineering, ice, dry-tooling, and long climbs"
+      "name": "Alpine unit",
+      "blurb": "mountaineering, ice climbing, dry-tooling, big/long climbs, mixed climbs"
     },
     "sport": {
-      "name": "Sport climbing section",
-      "blurb": "Natural rock, indoor climbing, and sport climbing"
+      "name": "Sport climbing unit",
+      "blurb": "rock climbing, wall climbing, sport climbs"
     },
     "ski": {
-      "name": "Ski mountaineering section",
-      "blurb": "Mountaineering on skis and mountain skiing"
+      "name": "Ski mountaineering unit",
+      "blurb": "mountaineering with skis, skiing"
     }
   },
   "sample": {
@@ -45,14 +45,14 @@
   },
   "home": {
     "title": "Tehran Climbing School",
-    "description": "Responsible training, domestic and international climb programs, and a clear path into mountain craft.",
+    "description": "Training, domestic and international climb programs, and a clear path to specialized units and the library.",
     "heroTitle": "Tehran Climbing School",
-    "heroLead": "A school for training, planning notable climbs, and practicing responsible mountain culture.",
+    "heroLead": "A school for training, planning notable domestic and international climbs, and practicing the school's values.",
     "ctaPrograms": "Climb programs",
     "ctaLibrary": "Handout library",
-    "ctaUnits": "Specialized sections",
-    "unitsHeading": "Three specialized sections",
-    "unitsLead": "Each section keeps its own field identity while sharing design and UX with the mother site.",
+    "ctaUnits": "Specialized units",
+    "unitsHeading": "Three specialized units",
+    "unitsLead": "Each unit keeps its own field identity while staying consistent with the mother site in design and UX.",
     "programsHeading": "Training and climb programs",
     "programsLead": "Beyond courses, the school plans and runs notable domestic and international climbs.",
     "valuesHeading": "Values we practice",
@@ -63,7 +63,7 @@
     "description": "How Tehran Climbing School positions training and climb leadership.",
     "heading": "About Tehran Climbing School",
     "lead": "The school is more than certificates: it teaches, designs climbs, and builds shared learning.",
-    "body1": "Site structure gives a clear path to specialized sections, courses, climb programs, reports, and the library.",
+    "body1": "Site structure gives a clear path to specialized units, courses, climb programs, reports, and the library.",
     "body2": "Until real details are confirmed, operational facts stay marked as sample content."
   },
   "courses": {
@@ -158,7 +158,7 @@
   },
   "footer": {
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Section links",
+    "sampleSites": "Unit links",
     "and": "and",
     "partner": "Kavehrs.com"
   },
@@ -169,12 +169,12 @@
     "home": "Back home"
   },
   "cross": {
-    "home": "Section home",
+    "home": "Unit home",
     "disciplines": "Disciplines",
     "courses": "Courses",
     "programs": "Climb programs",
     "reports": "Climb reports",
-    "related": "Related section",
-    "openOnSection": "On the specialized section"
+    "related": "Related unit",
+    "openOnSection": "On the specialized unit"
   }
 }
