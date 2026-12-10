@@ -157,9 +157,10 @@
     }
   },
   "footer": {
-    "rights": "مدرسة طهران للجبال",
     "photoCredit": "صورة خلفية توچال: Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "روابط الأقسام"
+    "sampleSites": "روابط الأقسام",
+    "and": "و",
+    "partner": "Kavehrs.com"
   },
   "notFound": {
     "title": "الصفحة غير موجودة",

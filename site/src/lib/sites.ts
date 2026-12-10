@@ -2,6 +2,7 @@ export {
   hubCrossSiteUrls,
   hubUnitDeepLinks,
   isUnitId,
+  partnerOrigin,
   siteOrigins,
   unitHasRoute,
   unitLocalePath,

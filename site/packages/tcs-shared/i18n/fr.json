@@ -157,9 +157,10 @@
     }
   },
   "footer": {
-    "rights": "École de montagne de Téhéran",
     "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
-    "sampleSites": "Liens des sections"
+    "sampleSites": "Liens des sections",
+    "and": "et",
+    "partner": "Kavehrs.com"
   },
   "notFound": {
     "title": "Page introuvable",
